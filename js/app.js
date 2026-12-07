@@ -207,14 +207,17 @@ function render(){
       main.appendChild(el("span","row-meta",(dc?"<span class='rm-dano'>"+esc(dc)+"</span>":"")+
         "<span>"+esc(m.tempo)+"</span><span>"+esc(m.alcance)+"</span>"+(m.concentracao?"<span>Concentração</span>":"")));
       const tags=el("span","tags");
-      const dot=el("span","sch-dot"); dot.style.background=schoolColor(m.escola); dot.title=m.escola; tags.appendChild(dot);
       if(multi) tags.appendChild(el("span","mini","·"+spellClasses(m).map(c=>c.slice(0,3)).join("/")));
       if(m.ritual) tags.appendChild(el("span","mini","R"));
       if(m.concentracao) tags.appendChild(el("span","mini","C"));
       if(hasMaterial(m)){ const mat=el("span","mini mat","M"); const md=materialDesc(m);
         mat.title="Componente material"+(md?": "+md:""); tags.appendChild(mat); }
       if(m.homebrew){ const hb=el("span","mini hb","HB"); hb.title="Homebrew — fora do Livro do Jogador 2024"; tags.appendChild(hb); }
-      row.append(star,main,tags);
+      // medalhão: miniatura da ilustração com anel na cor da escola; sem arte, só o ponto da escola
+      const art=artSlug(m);
+      const med=el("span","medalha"+(art?"":" sem"),art?'<img src="img/magias/mini/'+art+'.webp" alt="" width="32" height="32" loading="lazy" decoding="async">':"");
+      med.style.setProperty("--sc",schoolColor(m.escola)); med.title=m.escola;
+      row.append(star,med,main,tags);
       row.onclick=()=>{ state.selected=m.nome; showDetail(m);
         document.querySelectorAll(".spell-row").forEach(r=>r.classList.remove("sel")); row.classList.add("sel"); };
       g.appendChild(row);
@@ -243,12 +246,20 @@ function closeDetail(){
 window.addEventListener("popstate",e=>{
   if(!(e.state && e.state.grimDetail)) document.body.classList.remove("detail-open");
 });
+// nome do arquivo da ilustração (img/magias/<slug>.webp) — mesmo slug de tools/gerar-imagens.py
+function spellSlug(nome){
+  return nome.normalize("NFKD").replace(/[^\x00-\x7f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+}
+// só as magias listadas em data/imagens.js têm arte: as demais não fazem requisição nenhuma
+const ARTE=new Set(window.MAGIAS_ARTE||[]);
+function artSlug(m){ const s=spellSlug(m.nome); return ARTE.has(s)?s:""; }
 function showDetail(m){
   const pane=document.getElementById("detailPane");
   const wasOpen=document.body.classList.contains("detail-open");
   document.body.classList.add("detail-open");
   if(!wasOpen) history.pushState({grimDetail:true},"",location.href);
   const on=knownUnion().has(m.nome);
+  const art=artSlug(m);
   const lvlTxt = m.nivel===0 ? "Truque de "+m.escola : m.escola+" de "+m.nivel+"º círculo";
   let badges="";
   if(m.homebrew) badges+='<span class="badge hb" title="Fora do Livro do Jogador 2024">Homebrew</span>';
@@ -264,7 +275,10 @@ function showDetail(m){
       '<button class="detail-bar-star'+(on?" on":"")+'" id="dbarstar" aria-pressed="'+on+'"'+
         ' aria-label="'+(on?"Remover do grimório":"Adicionar ao grimório")+'">'+(on?"★":"☆")+'</button>'+
     '</div>'+
-    '<article class="detail" style="--sc:'+schoolColor(m.escola)+'">'+
+    // frontispício: a ilustração ocupa o painel de ponta a ponta e o título assenta no esmaecimento
+    (art?'<figure class="frontis"><img src="img/magias/'+art+'.webp" alt="" width="512" height="384" decoding="async"'+
+      ' onload="this.parentNode.classList.add(\'pronta\')"></figure>':'')+
+    '<article class="detail'+(art?' com-arte':'')+'" style="--sc:'+schoolColor(m.escola)+'">'+
     '<div class="lvl-school">'+esc(lvlTxt)+'</div>'+
     '<h2>'+esc(m.nome)+'</h2>'+
     (badges?'<div class="badges">'+badges+'</div>':'')+
@@ -278,6 +292,7 @@ function showDetail(m){
     '<div class="desc">'+fmtDesc(m.descricao)+'</div>'+
     '<div class="classlist">Classes: '+esc(m.classes.join(", "))+'</div>'+
     '<button class="detailbtn'+(on?" on":"")+'" id="dbtn">'+(on?"★ No grimório — remover":"☆ Adicionar ao grimório")+'</button></article>';
+  pane.scrollTop=0; // nova magia começa pelo frontispício, não no meio do texto da anterior
   document.getElementById("dbtn").onclick=()=>toggleKnown(m);
   const bs=document.getElementById("dbarstar"); if(bs) bs.onclick=()=>toggleKnown(m);
   const bk=document.getElementById("dback"); if(bk) bk.onclick=closeDetail;

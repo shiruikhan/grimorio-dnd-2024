@@ -1,14 +1,15 @@
-const CACHE = "grimorio-v3";
+const CACHE = "grimorio-v4";
 const ASSETS = [
   "./",
   "./index.html",
-  "./css/style.css?v=8",
+  "./css/style.css?v=9",
   "./js/dano.js",
-  "./js/app.js?v=3",
+  "./js/app.js?v=4",
   "./js/ficha.js",
   "./data/magias.js",
   "./data/classes.js",
   "./data/talentos.js",
+  "./data/imagens.js",
   "./favicon.svg",
   "./manifest.json",
   "./img/icon-192.png",

@@ -141,7 +141,11 @@ body.grim-mode .chk-known{color:var(--ouro);font-weight:700}
 .spell-row .nm{font-size:15.5px;line-height:1.25}
 .row-meta{display:none;gap:10px;font-size:13px;color:var(--pena);margin-top:2px;line-height:1.3;flex-wrap:wrap}
 .spell-row .tags{display:flex;gap:5px;align-items:center;flex:0 0 auto}
-.sch-dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:2px}
+/* medalhão da escola: miniatura da ilustração num anel da cor da escola; sem arte, só o ponto */
+.medalha{--sc:var(--pena);width:32px;height:32px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border-radius:50%}
+.medalha img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--relevo);
+  box-shadow:0 0 0 1.5px var(--sc)}
+.medalha.sem::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--sc)}
 .mini{font-size:11px;font-weight:700;color:var(--pena);border:1px solid var(--linha);border-radius:4px;padding:0 4px;line-height:16px}
 .mini.mat{border-color:var(--mat);color:var(--mat)}
 .mini.hb{color:var(--nanquim);background:var(--hb);border-color:var(--hb)}
@@ -158,6 +162,15 @@ body.grim-mode .circle-head{border-bottom-color:var(--ouro)}
   color:var(--pena);text-align:center;font-family:var(--serif);font-style:italic;font-size:18px}
 .empty p{max-width:28ch;margin:0}
 .detail{--sc:var(--verdete);max-width:44rem;padding:48px 56px 64px}
+/* frontispício: a ilustração de ponta a ponta no painel, dissolvendo-se no nanquim;
+   o título da magia assenta sobre o esmaecimento */
+.frontis{--mask:radial-gradient(130% 100% at 50% 22%,#000 48%,rgba(0,0,0,.6) 66%,transparent 84%);
+  position:relative;margin:0;max-width:44rem;aspect-ratio:16/10;max-height:62vh;overflow:hidden}
+.frontis img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity .4s ease;
+  -webkit-mask-image:var(--mask);mask-image:var(--mask)}
+.frontis.pronta img{opacity:1}
+.detail.com-arte{position:relative;margin-top:-128px;padding-top:0}
+.detail.com-arte .lvl-school,.detail.com-arte h2{text-shadow:0 1px 2px rgba(26,29,38,.8),0 0 24px rgba(26,29,38,.9)}
 .detail .lvl-school{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--sc);margin-bottom:4px}
 .detail h2{margin:0 0 14px;font-family:var(--serif);font-weight:500;font-size:44px;line-height:1.05;color:var(--velino);
   letter-spacing:-.01em;text-wrap:balance}
@@ -314,6 +327,7 @@ body.ficha-open{overflow:hidden}
   .app{grid-template-columns:208px minmax(280px,340px) 1fr}
   .detail{padding:36px 36px 56px}
   .detail h2{font-size:38px}
+  .detail.com-arte{margin-top:-112px}
   .dn-dados{font-size:32px}
   .props{grid-template-columns:repeat(2,minmax(0,1fr))}
   .props dt:nth-of-type(-n+2){grid-row:1}
@@ -371,6 +385,9 @@ body.ficha-open{overflow:hidden}
   body.detail-open .detail-pane{transform:translateX(0)}
   body.detail-open{overflow:hidden}
   .detail{padding:20px 18px 56px}
+  .frontis{max-width:none;aspect-ratio:4/3;max-height:none;
+    --mask:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.6) 72%,transparent)}
+  .detail.com-arte{margin-top:-72px}
   .detail .lvl-school{font-size:16.5px}
   .detail h2{font-size:32px}
   .desc{font-size:18px}
@@ -411,4 +428,5 @@ body.ficha-open{overflow:hidden}
 
 @media(prefers-reduced-motion:reduce){
   .detail-pane{transition:none}
+  .frontis img{transition:none}
 }

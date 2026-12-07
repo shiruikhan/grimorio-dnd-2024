@@ -15,6 +15,7 @@ Use a **versão online** no link acima, ou baixe e abra `index.html` no navegado
 - **Filtros**: por círculo (truque a 9º), escola, ritual, concentração e "só do grimório".
 - **Busca** por nome.
 - **Grimório pessoal**: clique na estrela (☆/★) para marcar as magias conhecidas. Salvo automaticamente no navegador (um grimório por classe).
+- **Ilustrações** (geradas com IA no ComfyUI): cada magia abre com um frontispício que se dissolve na página, e a lista mostra um medalhão com a miniatura, no anel da cor da escola. Magias ainda sem arte mostram só o ponto da escola.
 - **Detalhes completos** de cada magia: conjuração, alcance, componentes, duração e descrição integral.
 - **Dano em destaque**: magias que causam dano ganham um bloco próprio com os dados e o tipo (ex.: **8d6 Ígneo**), a salvaguarda ou o ataque, e a escada de dano por círculo de espaço (ou por nível de personagem, nos truques). Cada trecho de dano no texto e nas cartas impressas aparece na mesma cor, e no modo "Só do grimório" o dano aparece na própria lista.
 - **Ficha simplificada** (botão 🧙 Ficha): nome, nível e atributos do personagem. Calcula automaticamente (regras 2024) proficiência, CD de magia, ataque mágico, truques e magias preparadas permitidos e espaços de magia por círculo — com caixinhas de uso e botão de descanso longo. Tem exportação própria em folha A4 imprimível.
@@ -38,6 +39,9 @@ grimorio/
 │   └── talentos.js     talentos que alteram truques/magias preparadas
 └── tools/
     ├── verificar-dados.js   confere/regera os dados das magias (só para edição)
+    ├── gerar-imagens.py     gera as ilustrações das magias no ComfyUI (img/magias/<slug>.webp)
+    ├── imagens-magias.json  descrição visual (inglês) de cada magia usada nos prompts
+    ├── indexar-imagens.py   gera as miniaturas (img/magias/mini) e data/imagens.js; roda sozinho no fim do gerar-imagens.py
     └── conferir-dano.js     lista o dano que js/dano.js extraiu de cada magia
 ```
 

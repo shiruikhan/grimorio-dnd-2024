@@ -1,413 +1,1530 @@
 {
- "_nota": "Descrição visual (inglês) de cada magia para o ComfyUI. Usado por tools/gerar-imagens.py. Chave = nome exato em data/magias.json.",
- "Acudir os Moribundos": "a cleric kneeling over a fallen wounded warrior on a battlefield, soft pale glow stabilizing the dying body, faint wisps of life returning",
- "Amigos": "a charming bard smiling, pink enchanting shimmer drifting toward a captivated stranger, makeup powder sparkles",
- "Arte Druídica": "a druid's open hand over the forest floor making flowers bloom and sprout instantly, a tiny swirl of wind and drizzle above the palm, green nature magic",
- "Badalar Fúnebre": "a ghostly spectral funeral bell tolling in darkness, necrotic dark green sound waves rippling toward a frightened target, graveyard",
- "Bolha Ácida": "a glowing green bubble of acid bursting and splashing, corrosive droplets hissing on stone, dungeon",
- "Bordão Místico": "a wooden quarterstaff and club glowing with green druidic energy, vines and runes wrapping the wood, forest",
- "Chama Sagrada": "a beam of radiant golden holy light falling from the sky onto a cowering ghoul, a human cleric holding a holy symbol, temple ruins",
- "Chicote de Espinhos": "a long thorny vine whip lashing through the air, sharp thorns, green magic, forest battle",
- "Criar Chamas": "a small bright flame flickering in an open palm, warm orange light illuminating a dark cave, sparks",
- "Elementalismo": "a mage's hands with four tiny swirls orbiting: a water droplet, a gust of air, a pebble of earth and a small flame, elemental harmony",
- "Explosão Elemental": "a ball of churning elemental energy exploding outward, mixed fire, lightning, frost and acid shards, impact",
- "Fagulha Estelar": "a bright starry spark shooting like a tiny comet, silver stardust trail, night sky, cosmic magic",
- "Golpe Certeiro": "a warrior's eyes glowing with blue insight, faint arcane target sigil on an enemy's armor gap, precise sword thrust",
- "Ilusão Menor": "a shimmering illusory image of a wooden crate flickering half transparent, faint ghostly whisper, illusion magic",
- "Luz": "a small round pebble glowing with pure cool white light held in an open palm, illuminating a dark stone dungeon corridor, soft white glow, moonlight color",
- "Luzes Dançantes": "several floating glowing orbs of light dancing in the air like will-o'-wisps, dark forest at night",
- "Mensagem": "a wizard whispering into a pointing finger, a glowing silver thread of whispered words traveling across a canyon to a distant ally's ear",
- "Mãos Mágicas": "a floating spectral translucent blue hand lifting a key from a high shelf while a wizard gestures from afar, library",
- "Orientação": "a divine glowing hand blessing an adventurer's shoulder, soft golden guidance aura, focus and insight",
- "Palavra de Radiância": "a human priestess in white and gold robes speaking a holy word, a ring of blinding radiant light bursting around her, enemies recoiling",
- "Prestidigitação Arcana": "small playful magical tricks: sparks, a candle lighting itself, colorful puffs of smoke, a floating spoon, wizard's table",
- "Proteção Contra Lâminas": "a translucent shimmering barrier deflecting a sword blade, protective ward over a fighter",
- "Raio Místico": "a crackling beam of eldritch purple energy blasting from a warlock's hand, otherworldly power",
- "Raio de Fogo": "a streaking bolt of blazing fire shooting from a wizard's outstretched hand, embers and heat trails",
- "Raio de Gelo": "a frigid pale blue ray of frost shooting forward, ice crystals forming on its target",
- "Rajada de Veneno": "a cloud of toxic green poison spray erupting from a palm, noxious fumes",
- "Reparar": "a broken ceramic vase magically mending itself, golden lines of magic joining the shards",
- "Resistência": "a human cleric touching an ally's shoulder, a translucent golden protective ward shimmering over the ally",
- "Talho Mental": "a psychic slash of violet energy cutting through a creature's mind, psionic waves, glowing brain motif",
- "Taumaturgia": "a priest with a booming voice, glowing eyes, candles flaring, the ground trembling and doors slamming open, minor divine wonders",
- "Toque Chocante": "close-up of a hand crackling with blue lightning grabbing an armored knight, electric arcs across the metal armor",
- "Toque Necrótico": "a skeletal shadowy hand reaching out with dark necrotic energy, chilling green-black wisps",
- "Trovão": "a thunderous shockwave bursting around a caster, rippling air, booming sound waves, debris",
- "Zombaria Perversa": "a sneering jester bard hurling insults visualized as sharp purple psychic daggers of words",
- "Absorver Elementos": "a mage absorbing incoming fire and frost into a glowing shield, then channeling it into their weapon",
- "Alarme": "a campsite at night with a faint glowing line of arcane runes across the path, a spectral bell ringing as an intruder steps on it",
- "Amizade Animal": "a druid gently befriending a wild wolf, warm green glow of trust, forest",
- "Armadura Arcana": "a mage enveloped in a shimmering translucent blue armor of force, arcane runes",
- "Armadura de Agathys": "a warlock covered in a spectral frost armor of ice shards, cold mist, demonic glyphs",
- "Beberagem Cáustica de Tasha": "a line of bubbling corrosive green acid spraying in a stream, sizzling, potion vial",
- "Bom Fruto": "close-up of a druid's cupped hands holding a handful of glowing magical green and red berries, soft healing light, mistletoe",
- "Braços de Hadar": "dark tentacles of shadowy void erupting from a warlock, eldritch black limbs lashing out",
- "Bênção": "a priest blessing three adventurers, holy golden aura descending upon them",
- "Catapulta": "a heavy rock flying through the air by invisible force, motion blur",
- "Cerimônia": "a religious ceremony at an altar with candles, sacred water and a priest officiating, peaceful glow",
- "Comando": "a commanding paladin pointing and speaking a single word, enemy forced to kneel, golden aura",
- "Compreender Idiomas": "a scholar reading ancient glowing runes that translate into floating understandable symbols",
- "Convocar Familiar": "a small glowing spirit owl familiar emerging from a magical summoning circle",
- "Criar ou Destruir Água": "water pouring from thin air into a barrel, raindrops forming magically",
- "Curar Ferimentos": "a healing hand touching a wound, green and golden light closing the cut",
- "Danação": "a dark curse sigil glowing above a victim, shadowy chains of doom",
- "Destruição Cauterizante": "a sword engulfed in searing flames striking an enemy, setting them ablaze",
- "Destruição Colérica": "a weapon strike wreathed in psychic dread, enemy cowering in terror",
- "Destruição Divina": "a paladin's sword glowing with radiant holy light, smiting an undead creature",
- "Destruição Estrondosa": "a weapon strike releasing a thunderous shockwave knocking an enemy back",
- "Detectar Magia": "a mage's eyes glowing, magical auras of items revealed in a dark room",
- "Detectar Veneno e Doença": "a cleric sensing poison in a goblet, sickly green aura revealed",
- "Detectar o Bem e o Mal": "a paladin sensing auras of good gold and evil red around hidden creatures",
- "Disco Flutuante de Tenser": "a floating circular disc of force carrying treasure chests behind an adventurer",
- "Disfarçar-se": "an adventurer's appearance shimmering and changing into a different person, mirror reflection",
- "Duelo Compelido": "a paladin and a monster bound by a golden magical tether, forced duel",
- "Dádiva de Presteza": "an adventurer moving swiftly with a blue blur of speed",
- "Emaranhar": "grasping vines and roots erupting from the ground entangling enemies",
- "Enfeitiçar Pessoa": "a person enchanted with glowing pink eyes, spellbound smile",
- "Escrita Ilusória": "a scroll with glowing hidden illusory script shifting between messages",
- "Escudo Arcano": "a translucent blue barrier of force deflecting a sword strike",
- "Escudo da Fé": "a shimmering golden holy shield protecting a priest",
- "Faca de Gelo": "a dagger of ice thrown and exploding into frost shards",
- "Falar com Animais": "a druid conversing with a fox and a raven, forest clearing",
- "Farpas Prateadas": "silvery magical splinters swirling around an enemy, mocking glittering shards",
- "Favor Divino": "a warrior's weapon glowing with divine radiance from heaven",
- "Fogo das Fadas": "faerie fire, enemies outlined in glowing violet and blue light in darkness",
- "Gargalhada Nefasta de Tasha": "a creature rolling on the ground laughing uncontrollably, magical giggling sparkles",
- "Golpe Constritor": "a weapon strike sprouting writhing thorny vines that grab and restrain an enemy",
- "Graxa": "a slippery puddle of black grease on a floor, creatures slipping and falling",
- "Heroísmo": "a hero bathed in a golden glowing aura of courage, fearless stance",
- "Identificar": "a mage examining a glowing magical amulet, runes of knowledge floating",
- "Imagem Silenciosa": "an illusory dragon image created from shimmering light, silent illusion",
- "Infligir Ferimentos": "a hand charged with sickly necrotic energy striking a foe",
- "Leque Cromático": "a rainbow fan of dazzling colorful light bursting from a mage's hands",
- "Marca do Predador": "a hunter marking prey with a glowing red magical sigil, ranger aiming bow",
- "Mãos Flamejantes": "a cone of roaring flames bursting from a wizard's hands",
- "Mísseis Mágicos": "three glowing darts of magical force streaking toward a target",
- "Névoa Obscurecente": "a thick magical fog cloud spreading over a battlefield",
- "Onda Trovejante": "a wave of thunderous force blasting outward from a caster, knocking enemies back",
- "Orbe Cromático": "a sphere of swirling chromatic energy, fire, ice, lightning and acid colors",
- "Palavra Curativa": "a healer speaking a word, a burst of green healing light reaching a distant ally",
- "Passos Largos": "a ranger striding with glowing magical boots, swift movement",
- "Perdição": "a dark curse shadow affecting three enemies, hindering malign aura",
- "Proteção Contra o Bem e o Mal": "a protective glowing circle warding against demons and celestials",
- "Purificar Alimentos e Bebidas": "a cleric purifying a bowl of food and a jug of water with holy light",
- "Queda Suave": "adventurers floating gently down like feathers from a cliff",
- "Raio Guia": "a beam of radiant light striking a target, leaving a glowing mark",
- "Raio Nauseante": "a sickly green ray striking a creature, causing nausea",
- "Raio de Bruxa": "a crackling blue lightning beam of witch magic tethered to a foe",
- "Raio do Caos": "a chaotic bolt of shifting multicolored energy leaping between targets",
- "Repreensão Diabólica": "an infernal warlock surrounded by hellish flames, fiery retaliation",
- "Retirada Acelerada": "an adventurer dashing away rapidly with motion blur",
- "Salto": "an adventurer leaping incredibly high, magical boost",
- "Santuário": "a holy protective ward around a priest, enemies unable to attack",
- "Saraivada de Espinhos": "a volley of thorny projectiles shooting from a bow",
- "Servo Invisível": "an invisible servant floating objects around a wizard's study",
- "Sono": "creatures falling asleep, sleepy sparkly dust drifting, peaceful",
- "Sussurros Dissonantes": "dissonant whispers in purple spectral voices torturing a creature's mind",
- "Tremor de Terra": "the ground cracking and shaking, enemies falling, earthquake",
- "Vitalidade Vazia": "a warlock drawing dark energy to heal themselves, void vitality",
- "Abraço Terrestre de Maximilian": "a giant earthen hand rising from the ground grabbing an enemy",
- "Acalmar Emoções": "a calm aura of soft blue light soothing an angry crowd",
- "Alterar-se": "a shapeshifter partially transforming, scales and gills appearing",
- "Aprimorar Atributo": "an adventurer glowing with enhanced power, strength and grace",
- "Arma Espiritual": "a spectral glowing floating weapon striking an enemy",
- "Arma Mágica": "a sword glowing with arcane runes, magical enhancement",
- "Arrombar": "a locked door bursting open with magical force",
- "Augúrio": "a priest casting omens, glowing runes and bones on an altar",
- "Aumentar/Reduzir": "an adventurer growing giant and another shrinking tiny, magical size change",
- "Aura Mágica de Nystul": "an object with a false magical aura, misleading glow",
- "Auxílio": "a cleric blessing allies, golden aura restoring vigor",
- "Boca Encantada": "a magical mouth appearing on a stone wall, speaking a message",
- "Cativar": "a captivating bard holding an audience spellbound, enchanting music notes",
- "Cegueira/Surdez": "a creature struck blind, eyes covered in dark mist",
- "Chama Contínua": "an eternal magical flame burning in a lantern",
- "Chuva de Bolas de Neve de Snilloc": "magical snowballs falling and exploding into frost bursts",
- "Conhecimento Emprestado": "a mage absorbing knowledge from a glowing book",
- "Convocar Montaria": "a summoned spectral warhorse appearing in light",
- "Corda Extradimensional": "a rope rising into the air leading to an extradimensional space",
- "Cordão de Flechas": "a bundle of arrows floating and firing themselves",
- "Coroa da Loucura": "a twisted iron crown of madness above a creature's head, purple glow",
- "Crescer Espinhos": "sharp thorns sprouting from the ground, hazardous area",
- "Deslocamento Cinético": "an adventurer teleporting in a burst of kinetic energy",
- "Despedaçar": "a sharp shattering sound wave breaking crystals and stone",
- "Destruição Radiante": "a weapon strike blazing with radiant light, blinding enemy",
- "Detectar Pensamentos": "a mage reading thoughts, glowing visible mind waves",
- "Diabo da Poeira": "a swirling dust devil whirlwind sweeping across a battlefield",
- "Distorção Vórtice": "a creature twisted through a vortex of space, teleported",
- "Encontrar Armadilhas": "a rogue sensing hidden traps glowing in a dungeon corridor",
- "Escalada de Aranha": "an adventurer climbing walls and ceilings like a spider",
- "Escuridão": "a sphere of magical darkness swallowing light",
- "Esfera Flamejante": "a rolling sphere of blazing fire",
- "Espinho Mental": "a psychic spike piercing a creature's mind",
- "Esquentar Metal": "an armored knight in agony as their armor glows red hot",
- "Flecha Ácida de Melf": "a glowing green acid arrow streaking toward a target",
- "Força Espectral": "a powerful illusory monster created from spectral light",
- "Invisibilidade": "an adventurer fading into invisibility, translucent silhouette",
- "Invocar Fera": "a spectral beast summoned from glowing spirit energy",
- "Levitação": "a person floating in the air, magical levitation",
- "Localizar Animais ou Plantas": "a druid sensing nearby animals and plants with glowing trails",
- "Localizar Objeto": "a magical compass pointing to a hidden treasure",
- "Lufada de Vento": "a powerful gust of wind blasting through an area",
- "Lâmina Flamejante": "a scimitar of pure fire in a druid's hand",
- "Mensageiro Animal": "a raven carrying a message scroll across the sky",
- "Nuvem de Adagas": "a swirling cloud of spinning daggers",
- "Oração de Cura": "a group of allies healed by a glowing prayer",
- "Paralisar Pessoa": "a person frozen in place by glowing magical bonds",
- "Passo Nebuloso": "a mage teleporting in a puff of silvery mist",
- "Passo Sem Rastro": "adventurers moving silently through a forest leaving no tracks",
- "Pele-Casca": "a druid's skin turning into tough bark",
- "Proteção Contra Veneno": "a protective aura neutralizing poison",
- "Raio Ardente": "three rays of fire blasting forward",
- "Raio Lunar": "a pale silver beam of moonlight descending from the sky",
- "Raio do Enfraquecimento": "a black ray sapping a warrior's strength",
- "Reflexos": "illusory duplicates of a mage confusing enemies",
- "Repouso Tranquilo": "a peaceful corpse preserved by a soft protective glow",
- "Restauração Menor": "a cleric curing a disease, golden healing glow",
- "Sentido Feral": "a ranger with wild animal senses, glowing eyes",
- "Silêncio": "a sphere of absolute silence, sound waves blocked",
- "Sopro de Dragão": "an adventurer exhaling a cone of fire like a dragon",
- "Sugestão": "a mage whispering a hypnotic suggestion, swirling purple aura",
- "Teia": "thick sticky spider webs filling a dungeon corridor",
- "Tranca Arcana": "a door sealed with glowing arcane locks",
- "Turvar": "an adventurer's body blurring and shimmering",
- "Ver o Invisível": "a mage seeing invisible creatures revealed in ethereal glow",
- "Vigor Arcano": "a mage drawing arcane energy to heal",
- "Visão no Escuro": "an adventurer with glowing eyes seeing through darkness",
- "Vínculo de Proteção": "a protective golden bond linking two allies",
- "Zona da Verdade": "a glowing zone where creatures cannot lie",
- "Arma Elemental": "a weapon infused with swirling elemental energy, fire and lightning",
- "Aura de Vitalidade": "a healing aura radiating from a paladin",
- "Bola de Fogo": "a huge explosion of fire engulfing a group of enemies",
- "Caminhar Sobre as Águas": "adventurers walking on the surface of a lake",
- "Celeridade": "an adventurer moving at incredible speed, time distortion",
- "Clarividência": "a floating magical eye showing a distant location",
- "Contramagia": "a mage disrupting an enemy spell, shattering magic",
- "Convocar Feérico": "a summoned fey spirit, glowing ethereal fairy creature",
- "Convocar Relâmpagos": "lightning bolts striking down from a storm cloud",
- "Crescimento de Plantas": "plants and vines growing rapidly and overtaking an area",
- "Criar Comida e Água": "a magical feast of bread and water appearing",
- "Círculo Mágico": "a glowing magic circle trapping a demon",
- "Destruição Cegante": "a weapon strike bursting with blinding radiant light",
- "Dissipar Magia": "a mage dispelling an enchantment, magic dissolving",
- "Erupção de Terra": "the ground erupting with earth and stone",
- "Falar com Mortos": "a necromancer speaking with a spectral corpse",
- "Falar com Plantas": "a druid communicating with a sentient tree",
- "Flecha Relâmpago": "an arrow transforming into a bolt of lightning",
- "Fome de Hadar": "a sphere of dark void with grasping tentacles and cold",
- "Forma Gasosa": "an adventurer transforming into misty gas",
- "Fortaleza do Intelecto": "a mind shielded by a glowing psychic fortress",
- "Glifo de Proteção": "a glowing magical glyph inscribed on a door",
- "Guardiões Espirituais": "spectral guardian spirits swirling around a cleric",
- "Imagem Maior": "a detailed illusion of a giant monster made of light",
- "Indetectável": "a cloaked adventurer shielded from divination",
- "Inimigos por Toda Parte": "a terrified creature seeing illusory enemies everywhere",
- "Invocar Animais": "a pack of spectral wolves summoned from spirit light",
- "Invocar Barragem": "a barrage of summoned weapons raining down",
- "Invocar Morto-Vivo": "undead skeletons rising from the ground",
- "Lentidão": "enemies moving in slow motion, time distortion",
- "Luz do Dia": "a radiant sphere of daylight dispelling darkness",
- "Línguas": "a mage speaking and understanding all languages, glowing runes",
- "Manto do Cruzado": "a crusader surrounded by a radiant aura empowering allies",
- "Medo": "a ghostly terrifying apparition causing enemies to flee",
- "Mesclar-se às Rochas": "an adventurer merging into a stone wall",
- "Meteoros Momentâneos de Melf": "small fiery meteors orbiting a mage",
- "Montaria Fantasmagórica": "a ghostly spectral horse galloping at night",
- "Mortalha Espiritual": "a shroud of dark spirits surrounding a warlock",
- "Muralha de Vento": "a towering wall of swirling wind deflecting arrows",
- "Nevasca": "a raging blizzard of snow and ice",
- "Nuvem Fétida": "a nauseating cloud of green stinking gas",
- "Padrão Hipnótico": "a mesmerizing swirling pattern of colorful light",
- "Palavra Curativa em Massa": "a group of allies healed by a powerful word",
- "Pequeno Refúgio de Leomund": "a magical dome shelter protecting adventurers",
- "Piscar": "an adventurer blinking between dimensions",
- "Proteção Contra Energia": "a shield absorbing fire and lightning",
- "Relâmpago": "a massive bolt of lightning blasting across a line",
- "Remeter": "a magical message sent across vast distances",
- "Remover Maldição": "a cleric lifting a dark curse from a cursed person",
- "Respirar na Água": "adventurers breathing underwater, air bubbles",
- "Revivificar": "a cleric bringing a fallen ally back to life with golden light",
- "Rogar Maldição": "a witch casting a curse, dark ominous aura",
- "Simular Morte": "a person appearing dead, pale and motionless",
- "Sinal de Esperança": "a hopeful golden aura uplifting allies",
- "Toque Vampírico": "a vampiric hand draining life force",
- "Transferência de Vida": "life energy flowing from a cleric to an ally",
- "Voo": "an adventurer flying through the sky",
- "Arca Secreta de Leomund": "an ornate treasure chest fading into a shimmering ethereal rift, a wizard holding a tiny replica chest in hand, arcane runes",
- "Assassino Fantasmagórico": "a terrified man facing a towering shadowy nightmare creature made of his deepest fears, only he can see it, psychic horror",
- "Aura de Pureza": "a paladin radiating a clear white-blue protective aura, toxic green fumes and disease dissolving around allies",
- "Aura de Vida": "a paladin radiating a warm golden-green life aura, a fallen ally rising, necrotic shadows repelled",
- "Banimento": "a fiendish demon being sucked into a swirling violet planar portal, a cleric holding a holy symbol aloft",
- "Compulsão": "several soldiers forced to march in one direction against their will, glowing purple strings pulling them like puppets",
- "Confusão": "a group of soldiers attacking each other and wandering aimlessly, swirling purple spirals of madness above their heads",
- "Controlar Água": "a mage parting a river, two towering walls of water with a dry path between them, whirlpool",
- "Convocar Elemental": "a huge elemental spirit of fire, water, earth and air bursting from a glowing summoning circle",
- "Cão Fiel de Mordenkainen": "an invisible spectral guardian hound, only faintly visible, barking and biting an intruder at a camp entrance at night",
- "Defensor da Fé": "a large spectral angelic knight guardian with a glowing sword standing watch at a temple door",
- "Destruição Atordoante": "a warrior's weapon strike landing with a burst of golden force, enemy reeling stunned with stars of light",
- "Dominar Fera": "a druid with glowing eyes telepathically controlling a huge brown bear, green mental tether",
- "Enfeitiçar Monstro": "a fierce owlbear calmed and charmed, pink enchanting glow in its eyes, bard smiling",
- "Escudo Ardente": "a mage wreathed in a cloak of flames, half warm fire and half chill blue frost, attacker burned",
- "Esfera Resiliente de Otiluke": "a creature trapped inside a perfect shimmering transparent sphere of force, pounding on the walls",
- "Esfera Vitriólica": "a glowing emerald orb of acid exploding in a splash of corrosive green acid over enemies",
- "Fabricar": "a pile of raw wood and iron transforming into a finished wooden bridge, magical sparks and arcane geometry",
- "Fonte do Luar": "a druid glowing with silver moonlight, a cool pale aura illuminating a night forest, crescent moon",
- "Inseto Gigante": "a giant centipede, spider and wasp spirits summoned from glowing green magic, monstrous insects",
- "Invisibilidade Maior": "a translucent rogue barely visible, attacking with daggers while remaining invisible",
- "Invocar Aberração": "a tentacled aberrant spirit, beholder-like eye creature emerging from a rift in reality, psychic",
- "Invocar Constructo": "a spectral stone and metal construct golem summoned from glowing runes",
- "Invocar Elementais Menores": "small elemental creatures of fire, water, earth and air appearing around a mage",
- "Invocar Seres da Floresta": "dryads, pixies and forest sprites summoned from a glowing grove",
- "Localizar Criatura": "a ranger holding a glowing map, a thread of light leading to a distant creature",
- "Malogro": "a necromancer withering plants and draining a creature, dried leaves and cracked skin, necrotic decay",
- "Moldar Rochas": "a mage reshaping a boulder like clay with bare hands, carving a doorway in stone",
- "Movimentação Livre": "an adventurer moving freely through thick sticky webs and chains that slide off, aura of freedom",
- "Muralha de Fogo": "a towering wall of roaring fire splitting a battlefield, enemies recoiling",
- "Olho Arcano": "a small floating invisible glowing eye scouting a dark dungeon corridor",
- "Pele-Rocha": "an adventurer whose skin turns to grey stone, arrows bouncing off",
- "Polimorfia": "a fierce warrior mid-transformation into a harmless sheep, swirling transmutation magic",
- "Porta Dimensional": "a mage stepping through a shimmering rectangular door of light that opens in another place",
- "Presságio": "a seer peering into glowing visions of the future, swirling cosmic runes",
- "Proteção Contra a Morte": "a cleric's ward, a glowing golden shield stopping a skeletal death hand",
- "Santuário Particular de Mordenkainen": "a wizard's room sealed by glowing arcane walls, scrying eyes blocked",
- "Tempestade Glacial": "a violent hailstorm of huge jagged ice chunks raining down on a battlefield",
- "Tentáculos Negros de Evard": "writhing black rubbery tentacles bursting from the ground and grabbing enemies",
- "Terreno Alucinatório": "a deadly swamp disguised by illusion as a peaceful meadow, half real half illusion",
- "Vinha Agarradora": "a large vine lashing out and pulling an enemy across the ground",
- "Aljava Veloz": "a ranger firing two arrows at once, quiver magically refilling with glowing arrows, speed lines",
- "Animar Objetos": "swords, chairs and books coming to life and attacking, enchanted objects",
- "Coluna de Chamas": "a pillar of holy fire and radiance descending from the sky onto enemies",
- "Comunhão": "a priest kneeling before a radiant divine figure in the clouds, receiving answers",
- "Comunhão com a Natureza": "a druid with hands on ancient tree roots, sensing the landscape, glowing veins of nature",
- "Cone de Frio": "a cone of blizzard frost blasting from a mage's hands, enemies frozen solid",
- "Consagrar": "a sacred ground consecrated by golden light, holy runes on the earth",
- "Contato Extraplanar": "a mage reaching toward a cosmic entity of stars and eyes, mind strain",
- "Contágio": "a necromancer's touch spreading a sickly green disease to a victim",
- "Convocar Celestial": "a radiant angelic spirit with wings summoned from heaven",
- "Criar Passagem": "a solid stone wall opening a magical tunnel passage",
- "Criação": "a wizard creating a solid object from swirling shadowy material",
- "Curar Ferimentos em Massa": "a cleric healing a group of wounded soldiers with radiant golden-green light",
- "Círculo de Poder": "a paladin's aura of divine power protecting allies from spells",
- "Círculo de Teleporte": "a glowing permanent teleportation circle of runes on a stone floor, adventurers stepping in",
- "Cúpula Antivida": "a shimmering dome repelling beasts and monsters",
- "Despertar": "a tree and an animal awakened to intelligence, glowing eyes, druid touching them",
- "Despistar": "an invisible rogue sneaking away while an illusory duplicate remains",
- "Destruição Banidora": "a paladin's sword strike banishing a demon into a radiant rift",
- "Dissipar o Bem e o Mal": "a cleric with a holy symbol banishing a fiend back to its plane",
- "Dominar Pessoa": "a man with glowing violet eyes under mind control, a sorcerer controlling his thoughts",
- "Estática Sináptica": "a burst of psychic energy exploding over a group, brains crackling with violet static",
- "Golpe de Arço": "a warrior vanishing and reappearing in flashes, striking five enemies with a spectral blade, steel wind trails",
- "Invocar Dragão": "a draconic spirit with chromatic scales summoned in a burst of magic",
- "Invocar Elemental": "a spectral elemental spirit of fire, water, earth and air summoned",
- "Invocar Saraivada": "a volley of conjured spectral arrows raining over enemies",
- "Lendas e Histórias": "a sage reading glowing legends from an ancient artifact",
- "Ligação Telepática de Rary": "several adventurers linked by glowing mental threads, telepathic bond",
- "Missão": "a geas, a glowing magical command binding a creature, mystical oath",
- "Modificar Memória": "an enchanter altering memories, shimmering memory fragments rearranged",
- "Muralha de Energia": "an invisible wall of force shimmering faintly, stopping an army",
- "Muralha de Pedra": "a massive stone wall rising from the ground",
- "Mão de Bigby": "a giant glowing spectral hand grabbing and crushing an enemy",
- "Névoa Mortal": "a thick poisonous yellow-green fog cloud spreading over a battlefield",
- "Onda Destrutiva": "a cleric slamming a hammer down, shockwave of thunder and radiant light",
- "Paralisar Monstro": "a monster frozen in place by glowing magical chains",
- "Passo Arbóreo": "a druid stepping into one tree and emerging from another tree far away",
- "Praga de Insetos": "a swarm of locusts and biting insects swarming an area",
- "Presença Régia de Yolande": "a regal queen radiating a golden aura of command, enemies bowing",
- "Reencarnar": "a soul reborn into a new body, glowing life energy",
- "Restauração Maior": "a cleric restoring a cursed hero, dark aura dispelled by golden light",
- "Reviver os Mortos": "a priest raising a fallen hero from death, golden divine light",
- "Similaridade": "a group of adventurers disguised as different people by illusion",
- "Sonho": "a mage entering a sleeping person's dream, ethereal dreamscape",
- "Telecinese": "a mage levitating a huge boulder and a soldier with telekinetic force",
- "Tempestade Radiante de Jallarzi": "a radiant storm of searing white light crackling over enemies",
- "Vidência": "a crystal ball showing a distant hero, scrying eye",
- "Âncora Planar": "a planar binding circle trapping a demon with glowing chains",
- "Aliado Extraplanar": "a celestial angel ally summoned from another plane",
- "Banquete de Heróis": "a magnificent glowing feast on a long table, heroes dining",
- "Barreira de Lâminas": "a wall of swirling spinning blades",
- "Caldeirão Borbulhante de Tasha": "a witch's bubbling cauldron of glowing potions",
- "Caminhar no Vento": "adventurers transformed into clouds of wind, flying",
- "Contingência": "a mage setting a contingent spell triggered by a condition, glowing runes",
- "Corrente de Relâmpagos": "a chain of lightning arcing between several enemies",
- "Criar Mortos-Vivos": "a necromancer raising zombies and ghouls from graves",
- "Cura Completa": "a cleric fully healing a gravely wounded warrior, radiant restoration",
- "Círculo da Morte": "a sphere of necrotic black energy expanding and killing creatures",
- "Dança Irresistível de Otto": "a creature dancing uncontrollably, musical magic",
- "De Carne para Pedra": "a warrior slowly turning to stone from the feet up",
- "Desintegrar": "a green ray disintegrating a creature into dust",
- "Encontrar o Caminho": "a glowing magical path guiding adventurers through a maze",
- "Esfera Congelante de Otiluke": "a frozen sphere exploding into frost, enemies frozen",
- "Globo de Invulnerabilidade": "a shimmering protective globe deflecting spells",
- "Ilusão Programada": "an illusion triggered when someone enters, illusory guardians",
- "Invocar Feérico": "a fey creature summoned from feywild magic",
- "Invocar Ínfero": "a fiend demon summoned from hellfire",
- "Invocação Instantânea de Drawmij": "a magic item teleporting instantly to a wizard's hand",
- "Mau Olhado": "a warlock's evil eye cursing an enemy",
- "Moléstia": "a necrotic disease spreading through a victim",
- "Mover Terra": "the earth reshaping, hills moving",
- "Muralha de Espinhos": "a wall of thick thorny vines",
- "Muralha de Gelo": "a towering wall of ice",
- "Palavra de Regresso": "a cleric and allies teleporting home to a temple",
- "Portais Arcanos": "two linked arcane portals",
- "Proibição": "a warded sanctuary blocking teleportation",
- "Proteger Fortaleza": "a fortress protected by arcane wards",
- "Raio Solar": "a beam of brilliant sunlight blasting through darkness",
- "Receptáculo Arcano": "a soul trapped inside a magical gemstone",
- "Sugestão em Massa": "a crowd under hypnotic suggestion",
- "Transporte via Plantas": "a druid stepping into a tree and emerging far away",
- "Visão da Verdade": "a mage seeing through illusions, true sight",
- "Bola de Fogo Adiável": "a glowing bead of fire hovering, about to explode",
- "Cárcere de Energia": "a creature trapped in a cage of force",
- "Dedo da Morte": "a necromancer pointing a finger, necrotic ray killing a man",
- "Espada de Mordenkainen": "a spectral glowing sword floating and striking",
- "Forma Etérea": "a ghostly adventurer phasing through walls",
- "Inverter a Gravidade": "soldiers and rocks falling upward into the sky",
- "Invocar Celestial": "a celestial angel summoned",
- "Mansão Magnífica de Mordenkainen": "a magnificent extradimensional mansion with grand halls",
- "Miragem Arcana": "an illusory landscape hiding the real terrain",
- "Palavra Sagrada": "a cleric uttering a holy word, blinding light, fiends banished",
- "Palavra de Poder: Fortificar": "a cleric speaking a word of power, allies glowing with temporary vitality",
- "Projetar Imagem": "a mage's illusory double appearing far away",
- "Rajada Prismática": "a prismatic spray of rainbow beams",
- "Refugiar": "a creature imprisoned in a demiplane prison",
- "Regeneração": "a severed limb regrowing with green life magic",
- "Ressurreição": "a long-dead hero resurrected by divine radiance",
- "Simulacro": "an illusory duplicate made of snow and ice",
- "Símbolo": "a powerful glowing glyph inscribed on a stone floor",
- "Teleporte": "a mage and allies vanishing in a flash of teleportation",
- "Tempestade de Fogo": "a firestorm engulfing a city",
- "Transição Planar": "adventurers stepping through a portal to another plane",
- "Antipatia/Simpatia": "a magical aura repelling creatures and attracting others",
- "Aura Sagrada": "a cleric radiating a holy aura of protection",
- "Campo Antimagia": "a sphere where all magic fades",
- "Clone": "a clone growing inside a magical vat",
- "Controlar o Clima": "a druid controlling a massive storm",
- "Dominar Monstro": "a monster dominated by a mage's will",
- "Explosão Solar": "a blinding explosion of sunlight",
- "Formas Animais": "adventurers transforming into wild animals",
- "Labirinto": "a creature trapped in an endless magical labyrinth",
- "Limpar a Mente": "a mind shielded from divination",
- "Loquacidade": "a silver-tongued speaker persuading a crowd",
- "Nuvem Incendiária": "a cloud of burning embers",
- "Palavra de Poder: Atordoar": "a word of power stunning an enemy",
- "Semiplano": "a mysterious door leading to a demiplane",
- "Suplício": "a mind shattered by psychic energy, feeblemind",
- "Telepatia": "two minds linked across vast distance",
- "Terremoto": "a massive earthquake destroying a city",
- "Tsunami": "a colossal tsunami wave crashing onto a coastline",
- "Aprisionamento": "a creature sealed inside a glowing gemstone prison",
- "Chuva de Meteoros": "fiery meteors raining down from the sky onto a battlefield",
- "Cura Completa em Massa": "a cleric healing an army with radiant light",
- "Desejo": "an archmage making a wish, reality bending",
- "Encarnação Fantasmagórica": "a terrifying phantasmal nightmare creature",
- "Metamorfose": "a creature transforming into a dragon",
- "Muralha Prismática": "a prismatic wall of shimmering rainbow layers",
- "Palavra de Poder: Matar": "a lich speaking a word of death, enemy falling dead",
- "Palavra de Poder: Salvar": "a word of power saving allies, radiant shield",
- "Parar o Tempo": "time frozen around a wizard",
- "Polimorfia Total": "a creature transformed completely",
- "Portal": "a massive swirling portal to another plane",
- "Projeção Astral": "adventurers projecting into the silver astral sea",
- "Ressurreição Verdadeira": "a hero resurrected by divine power",
- "Sexto Sentido": "an adventurer with foresight, glowing third eye",
- "Tempestade da Vingança": "a massive storm of vengeance with lightning, acid rain and hail"
+ "_nota": "Descrição visual (inglês) de cada magia para o ComfyUI (Z-Image Turbo). Usado por tools/gerar-imagens.py. Chave = nome exato em data/magias.json. 'curadoria' anota por que o prompt foi reescrito.",
+ "Acudir os Moribundos": {
+  "p": "a cleric kneeling over a fallen wounded warrior on a battlefield, soft pale glow stabilizing the dying body, faint wisps of life returning"
+ },
+ "Amigos": {
+  "p": "a soft cloud of glowing pink charm sparkles and floating heart-shaped motes swirling around a gruff mercenary's face, his scowl melting into a dazed smile, tavern interior",
+  "curadoria": "personagem posando, sem encanto visível"
+ },
+ "Arte Druídica": {
+  "p": "a druid's hand over a forest floor where a flower bud blooms instantly, a tiny campfire flickers alight, falling leaves and a faint spectral fairy swirl around",
+  "curadoria": "só uma pessoa andando na floresta, nenhum efeito"
+ },
+ "Badalar Fúnebre": {
+  "p": "a huge translucent ghostly funeral bell tolling in midair over a misty graveyard, dark green necrotic sound rings rippling down onto a small wounded medieval soldier",
+  "curadoria": "sem sino; figuras encapuzadas dominam"
+ },
+ "Bolha Ácida": {
+  "p": "a glowing green bubble of acid bursting and splashing, corrosive droplets hissing on stone, dungeon"
+ },
+ "Bordão Místico": {
+  "p": "a gnarled wooden quarterstaff wrapped in glowing green vines and sprouting leaves, held by a robed druid and swinging down onto a snarling goblin with a wooden club, forest clearing",
+  "curadoria": "criatura parecida com Yoda (personagem protegido)"
+ },
+ "Chama Sagrada": {
+  "p": "a narrow column of radiant golden holy light descending from the sky onto a small cowering ghoul in temple ruins, its flesh smoking, no caster visible",
+  "curadoria": "figura em chamas sentada, sem coluna de luz do alto"
+ },
+ "Chicote de Espinhos": {
+  "p": "a long green vine whip covered in sharp thorns lashing through the air and coiling around an orc's wrist, thorns biting in, forest clearing",
+  "curadoria": "orc amarrado domina, sem chicote"
+ },
+ "Criar Chamas": {
+  "p": "a small bright flame flickering in an open palm, warm orange light illuminating a dark cave, sparks"
+ },
+ "Elementalismo": {
+  "p": "an open palm with four tiny elemental wisps orbiting it: a swirl of mist and water droplets, a gust of air, floating pebbles of earth and a small flame",
+  "curadoria": "só chama na mão, idêntico a Criar Chamas"
+ },
+ "Explosão Elemental": {
+  "p": "a ball of churning elemental energy exploding outward, mixed fire, lightning, frost and acid shards, impact"
+ },
+ "Fagulha Estelar": {
+  "p": "a bright starry spark shooting like a tiny comet, silver stardust trail, night sky, cosmic magic"
+ },
+ "Golpe Certeiro": {
+  "p": "a warrior's eyes glowing with blue insight, faint arcane target sigil on an enemy's armor gap, precise sword thrust"
+ },
+ "Ilusão Menor": {
+  "p": "a shimmering half-transparent illusory wooden crate in a dungeon corridor, its edges flickering and dissolving into faint blue light, empty stone floor around it",
+  "curadoria": "goblin quase nua domina, sem ilusão"
+ },
+ "Luz": {
+  "p": "a small stone pebble on a dungeon floor blazing with bright cool white light like a tiny star, illuminating damp stone walls of a dark corridor",
+  "curadoria": "corredor escuro sem fonte de luz evidente"
+ },
+ "Luzes Dançantes": {
+  "p": "four floating glowing orbs of warm light like hovering lanterns drifting through a dark forest path at night, casting soft pools of light on the trees",
+  "curadoria": "retrato de feiticeira, sem as luzes flutuantes"
+ },
+ "Mensagem": {
+  "p": "a wizard whispering into a pointing finger, a glowing silver thread of whispered words traveling across a canyon to a distant ally's ear"
+ },
+ "Mãos Mágicas": {
+  "p": "a floating translucent spectral blue hand lifting a brass key from a high library shelf, no body attached, glowing faintly among dusty books",
+  "curadoria": "maga com círculo mágico, sem a mão espectral"
+ },
+ "Orientação": {
+  "p": "a divine glowing hand blessing an adventurer's shoulder, soft golden guidance aura, focus and insight"
+ },
+ "Palavra de Radiância": {
+  "p": "a robed cleric standing in a temple with a sphere of brilliant white and golden holy light bursting outward from her body in all directions, several skeletons around her blinded and cracking in the light",
+  "curadoria": "parece um anel/portal de fogo, não explosão radiante"
+ },
+ "Prestidigitação Arcana": {
+  "p": "a wizard's cluttered table where a candle lights itself, a spoon floats, colorful puffs of smoke pop and a stain vanishes from a cloth, playful tiny sparks",
+  "curadoria": "criatura fofa domina a imagem"
+ },
+ "Proteção Contra Lâminas": {
+  "p": "a faint translucent shimmering ward like a soap-bubble shell deflecting an enemy sword blade in a spray of sparks, the blow glancing aside, dark ruins",
+  "curadoria": "sem barreira; guerreira com espada domina"
+ },
+ "Raio Místico": {
+  "p": "a crackling beam of eldritch purple energy blasting from a warlock's hand, otherworldly power"
+ },
+ "Raio de Fogo": {
+  "p": "a streaking bolt of blazing fire shooting from a wizard's outstretched hand, embers and heat trails"
+ },
+ "Raio de Gelo": {
+  "p": "a frigid pale blue ray of frost shooting forward, ice crystals forming on its target"
+ },
+ "Rajada de Veneno": {
+  "p": "a robed wizard thrusting an open hand forward, a puff of thick toxic green gas spraying from the palm onto a coughing bandit, dark forest",
+  "curadoria": "mostra uma palmeira em vez de uma mão"
+ },
+ "Reparar": {
+  "p": "a broken ceramic vase magically mending itself, golden lines of magic joining the shards"
+ },
+ "Resistência": {
+  "p": "a cleric touching an ally's shoulder, a translucent golden ward shimmering over the ally as a gout of fire splashes harmlessly weakened against it",
+  "curadoria": "retrato de freira, nenhum efeito"
+ },
+ "Talho Mental": {
+  "p": "a psychic slash of violet energy cutting through a creature's mind, psionic waves, glowing brain motif"
+ },
+ "Taumaturgia": {
+  "p": "a priest with a booming voice, glowing eyes, candles flaring, the ground trembling and doors slamming open, minor divine wonders"
+ },
+ "Toque Chocante": {
+  "p": "close-up of a hand crackling with blue lightning grabbing an armored knight, electric arcs across the metal armor"
+ },
+ "Toque Necrótico": {
+  "p": "a shadowy skeletal hand wreathed in black and sickly green necrotic wisps gripping an armored forearm, the flesh beneath withering and graying, close-up",
+  "curadoria": "criatura chifruda posando"
+ },
+ "Trovão": {
+  "p": "a robed sorcerer in the center of a visible circular shockwave of rippling air bursting outward along the ground, dust ring and pebbles blown outward, goblins at the edge staggering backward",
+  "curadoria": "redemoinho em espiral em vez de onda de choque"
+ },
+ "Zombaria Perversa": {
+  "p": "jagged purple psychic shards of mockery flying from a small jester bard toward a huge ogre's head, the shards striking his temple, the ogre wincing",
+  "curadoria": "ogro emite a energia, papéis invertidos"
+ },
+ "Absorver Elementos": {
+  "p": "a mage absorbing incoming fire and frost into a glowing shield, then channeling it into their weapon"
+ },
+ "Alarme": {
+  "p": "a campsite at night with a faint glowing line of arcane runes across the path, a spectral bell ringing as an intruder steps on it"
+ },
+ "Amizade Animal": {
+  "p": "a druid gently befriending a wild wolf, warm green glow of trust, forest"
+ },
+ "Armadura Arcana": {
+  "p": "a mage enveloped in a shimmering translucent blue armor of force, arcane runes"
+ },
+ "Armadura de Agathys": {
+  "p": "a warlock covered in a spectral frost armor of ice shards, cold mist, demonic glyphs"
+ },
+ "Beberagem Cáustica de Tasha": {
+  "p": "a robed wizard pointing a hand down a stone corridor, a straight line of bubbling bright green acid spraying across two leather-armored bandits whose armor sizzles with green smoke, no fire",
+  "curadoria": "cabeças dos alvos pegando fogo, elemento errado"
+ },
+ "Bom Fruto": {
+  "p": "close-up of a druid's cupped hands holding a handful of glowing magical green and red berries, soft healing light, mistletoe"
+ },
+ "Braços de Hadar": {
+  "p": "dark tentacles of shadowy void erupting from a warlock, eldritch black limbs lashing out"
+ },
+ "Bênção": {
+  "p": "a priest blessing three adventurers, holy golden aura descending upon them"
+ },
+ "Catapulta": {
+  "p": "a robed wizard flicking a hand as a fist-sized stone flies through the air on its own in a straight line, faint blue force trail behind it, about to strike a goblin",
+  "curadoria": "goblin disparando bala de canhão com arma de fogo, anacronismo"
+ },
+ "Cerimônia": {
+  "p": "a religious ceremony at an altar with candles, sacred water and a priest officiating, peaceful glow"
+ },
+ "Comando": {
+  "p": "an armored paladin pointing and shouting, a golden wave of commanding light striking an orc warrior who drops his axe and kneels on the ground",
+  "curadoria": "o orc é quem aponta, sem paladino"
+ },
+ "Compreender Idiomas": {
+  "p": "a scholar reading ancient glowing runes that translate into floating understandable symbols"
+ },
+ "Convocar Familiar": {
+  "p": "a small glowing spirit owl familiar emerging from a magical summoning circle"
+ },
+ "Criar ou Destruir Água": {
+  "p": "water pouring from thin air into a barrel, raindrops forming magically"
+ },
+ "Curar Ferimentos": {
+  "p": "a healing hand touching a wound, green and golden light closing the cut"
+ },
+ "Danação": {
+  "p": "a dark purple curse sigil glowing above a knight's head, shadowy chains of doom coiling around his body, the knight weakened and stumbling",
+  "curadoria": "figura sombria genérica, sem vítima amaldiçoada"
+ },
+ "Destruição Cauterizante": {
+  "p": "a sword engulfed in searing flames striking an enemy, setting them ablaze"
+ },
+ "Destruição Colérica": {
+  "p": "a sword strike landing on a bandit's shoulder, dark necrotic shadow erupting from the wound, the bandit cowering with a terrified face",
+  "curadoria": "cavaleiro sombrio e mulher posando, sem golpe"
+ },
+ "Destruição Divina": {
+  "p": "a paladin's sword blazing with radiant golden holy light smiting a skeleton, bones shattering in a burst of divine light",
+  "curadoria": "o smiter é um morto-vivo; invertido"
+ },
+ "Destruição Estrondosa": {
+  "p": "an armored knight bringing a glowing warhammer down onto the ground in front of a grey-skinned tusked ogre, a pale blue thunder shockwave ring exploding from the hammer, the ogre knocked flat on his back in the dust, ruined stone courtyard",
+  "curadoria": "orc idêntico ao Hulk (franquia Marvel)"
+ },
+ "Detectar Magia": {
+  "p": "a dark treasure room where scattered objects glow with faint colored auras, a sword blue, an amulet violet, a ring gold, mundane items unlit",
+  "curadoria": "menina encapuzada domina, sem auras"
+ },
+ "Detectar Veneno e Doença": {
+  "p": "a cleric sensing poison in a goblet, sickly green aura revealed"
+ },
+ "Detectar o Bem e o Mal": {
+  "p": "a dark crypt seen through translucent walls, a fiend silhouette glowing red behind one wall and an angelic shape glowing gold in another room",
+  "curadoria": "silhuetas confusas, efeito pouco claro"
+ },
+ "Disco Flutuante de Tenser": {
+  "p": "a flat glowing circular disc of blue force hovering waist-high in a dungeon, carrying stacked treasure chests and gold coins, nobody holding it",
+  "curadoria": "cavaleiro carrega o baú, disco no chão"
+ },
+ "Disfarçar-se": {
+  "p": "a hooded rogue looking into a tall mirror, the reflection showing a completely different person, an old bearded merchant, shimmering illusion ripples across the rogue's body",
+  "curadoria": "reflexo idêntico, não mostra o disfarce"
+ },
+ "Duelo Compelido": {
+  "p": "a paladin and a monster bound by a golden magical tether, forced duel"
+ },
+ "Dádiva de Presteza": {
+  "p": "a burst of silver light flaring around a rogue's blurred hands already drawing twin daggers, motion streaks, startled bandits frozen in the background",
+  "curadoria": "retrato genérico de rosto"
+ },
+ "Emaranhar": {
+  "p": "thick grasping vines and roots bursting from a square patch of grassy ground and wrapping tightly around the legs of four struggling goblins who cannot move, forest clearing",
+  "curadoria": "vinhas no tronco da árvore, goblins não estão presos"
+ },
+ "Enfeitiçar Pessoa": {
+  "p": "a robed enchanter gesturing at a town guard in chainmail, pink glowing spiral motes swirling around the guard's head, the guard lowering his spear with a dazed friendly smile, village street",
+  "curadoria": "retrato genérico de mulher"
+ },
+ "Escrita Ilusória": {
+  "p": "a scroll with glowing hidden illusory script shifting between messages"
+ },
+ "Escudo Arcano": {
+  "p": "a translucent hexagonal barrier of blue force flaring in front of a wizard, an incoming arrow and a sword blade glancing off it in sparks",
+  "curadoria": "anjo com espadas, sem barreira"
+ },
+ "Escudo da Fé": {
+  "p": "a shimmering translucent golden field of holy light surrounding an armored warrior, an enemy sword blade glancing off it in sparks, a cleric behind raising a holy symbol",
+  "curadoria": "escudo físico em vez de campo mágico"
+ },
+ "Faca de Gelo": {
+  "p": "a jagged shard of ice hurled like a dagger striking an orc and exploding into a burst of frost shards and freezing mist",
+  "curadoria": "anjo de gelo; sem adaga lançada"
+ },
+ "Falar com Animais": {
+  "p": "a druid conversing with a fox and a raven, forest clearing"
+ },
+ "Farpas Prateadas": {
+  "p": "glittering silvery splinters of light swirling around an orc's eyes like a cloud of shards, his axe swing veering off and missing",
+  "curadoria": "personagem posando, sem farpas"
+ },
+ "Favor Divino": {
+  "p": "a warrior's weapon glowing with divine radiance from heaven"
+ },
+ "Fogo das Fadas": {
+  "p": "a dark cave where several crouching goblins are suddenly outlined in glowing violet and blue sparkling faerie light, their silhouettes revealed",
+  "curadoria": "silhuetas femininas nuas"
+ },
+ "Gargalhada Nefasta de Tasha": {
+  "p": "a creature rolling on the ground laughing uncontrollably, magical giggling sparkles"
+ },
+ "Golpe Constritor": {
+  "p": "a sword wound sprouting thorny green vines that wrap tightly around a bandit's torso and arms, restraining him, forest",
+  "curadoria": "mulher segura espada e está amarrada, papéis confusos"
+ },
+ "Graxa": {
+  "p": "a slippery puddle of black grease on a floor, creatures slipping and falling"
+ },
+ "Heroísmo": {
+  "p": "a hero bathed in a golden glowing aura of courage, fearless stance"
+ },
+ "Identificar": {
+  "p": "a mage examining a glowing magical amulet, runes of knowledge floating"
+ },
+ "Imagem Silenciosa": {
+  "p": "a large shimmering illusory dragon made of translucent light looming in a canyon, goblins fleeing in fear, the image faintly transparent at its edges",
+  "curadoria": "estatueta de anjo numa mão"
+ },
+ "Infligir Ferimentos": {
+  "p": "a hand crackling with black and sickly green necrotic energy pressed against a knight's breastplate, the skin at his neck withering and graying",
+  "curadoria": "figura encapuzada posando"
+ },
+ "Leque Cromático": {
+  "p": "a rainbow fan of dazzling colorful light bursting from a mage's hands"
+ },
+ "Marca do Predador": {
+  "p": "a hunter marking prey with a glowing red magical sigil, ranger aiming bow"
+ },
+ "Mãos Flamejantes": {
+  "p": "a wide fan-shaped cone of roaring flames bursting from two spread hands in the foreground, engulfing several small goblins ahead",
+  "curadoria": "monstro de fogo, sem cone saindo das mãos"
+ },
+ "Mísseis Mágicos": {
+  "p": "three glowing violet darts of magical force streaking through the air on curved trails, converging onto a recoiling orc, dark forest",
+  "curadoria": "orc dispara a magia, papéis invertidos"
+ },
+ "Névoa Obscurecente": {
+  "p": "a dense rolling bank of thick white fog swallowing part of a battlefield, medieval soldiers' silhouettes fading and vanishing into the mist",
+  "curadoria": "esfera sólida em vez de névoa"
+ },
+ "Onda Trovejante": {
+  "p": "a robed wizard thrusting both hands forward, a wave of rippling pale thunder force bursting outward, three goblins hurled backward through the air, rippling sound rings and flying dust, no fire",
+  "curadoria": "cubo de fogo, elemento errado"
+ },
+ "Orbe Cromático": {
+  "p": "a sphere of swirling chromatic energy, fire, ice, lightning and acid colors"
+ },
+ "Palavra Curativa": {
+  "p": "a bright ribbon of green and golden healing light flying across a battlefield onto a fallen fighter, his wounds closing in a glow",
+  "curadoria": "figura de costas, sem cura"
+ },
+ "Passos Largos": {
+  "p": "a hooded ranger in leather armor and green cloak striding with long fast steps across a meadow, faint glowing green magic around his boots, dust trails behind",
+  "curadoria": "roupa moderna estilo escoteiro, anacronismo"
+ },
+ "Perdição": {
+  "p": "three enemy medieval soldiers each wrapped in a dark violet curse aura, shadowy hands tugging at their arms, their sword swings faltering",
+  "curadoria": "figura sombria posando, sem maldição clara"
+ },
+ "Proteção Contra o Bem e o Mal": {
+  "p": "a robed cleric touching the shoulder of a kneeling armored adventurer, a soft white glowing aura around the adventurer, a red-skinned horned fiend and a skeletal undead lunging at him and bouncing off the light, dark crypt with stone pillars",
+  "curadoria": "runas parecem letras/texto e o cavaleiro virou o próprio demônio com chifres"
+ },
+ "Purificar Alimentos e Bebidas": {
+  "p": "a cleric purifying a bowl of food and a jug of water with holy light"
+ },
+ "Queda Suave": {
+  "p": "five adventurers drifting gently down from a high cliff like feathers, softly glowing, cloaks floating upward, ground far below",
+  "curadoria": "só um raio verde, sem queda suave"
+ },
+ "Raio Guia": {
+  "p": "a beam of radiant golden light streaking from a cleric's hand and striking an orc in the chest, the orc left glowing with shimmering golden light, dark battlefield",
+  "curadoria": "raio atinge um objeto, sem alvo"
+ },
+ "Raio Nauseante": {
+  "p": "a sickly yellow-green ray striking an orc in the gut, the orc doubled over in nausea, green fumes swirling around him",
+  "curadoria": "orc sem camisa posando, sem raio"
+ },
+ "Raio de Bruxa": {
+  "p": "a crackling blue lightning beam of witch magic tethered to a foe"
+ },
+ "Raio do Caos": {
+  "p": "a writhing mass of multicolored chaotic energy, shifting between fire, ice and lightning hues, striking a goblin then leaping in an arc to a second one",
+  "curadoria": "mulher com espadas rosas"
+ },
+ "Repreensão Diabólica": {
+  "p": "hellish green flames suddenly engulfing an attacking bandit mid-swing, the bandit screaming inside infernal fire, dark ruins",
+  "curadoria": "lobisomem domina, sem chamas infernais"
+ },
+ "Retirada Acelerada": {
+  "p": "an adventurer dashing away rapidly with motion blur"
+ },
+ "Salto": {
+  "p": "an adventurer leaping incredibly high across a wide chasm, a faint glowing trail of magic beneath his boots, tiny figure against sky",
+  "curadoria": "monstro alado, sem salto"
+ },
+ "Santuário": {
+  "p": "a faint golden dome of holy light around a kneeling wounded priest, an orc outside raising an axe but hesitating, unable to strike",
+  "curadoria": "sem domo; orcs posando"
+ },
+ "Saraivada de Espinhos": {
+  "p": "an arrow striking the ground among goblins and bursting into a spray of sharp wooden thorns showering them, forest",
+  "curadoria": "goblin atira a flecha, papéis invertidos"
+ },
+ "Servo Invisível": {
+  "p": "a broom sweeping by itself, a teapot pouring itself and books stacking themselves in an empty wizard's study, moved by an unseen force",
+  "curadoria": "mago visível faz as tarefas"
+ },
+ "Sono": {
+  "p": "creatures falling asleep, sleepy sparkly dust drifting, peaceful"
+ },
+ "Sussurros Dissonantes": {
+  "p": "dissonant purple spectral whispering mouths swirling around an orc's head, the orc clutching his ears and fleeing in panic",
+  "curadoria": "casal abraçado, sem efeito"
+ },
+ "Tremor de Terra": {
+  "p": "the ground cracking and heaving in a ring of split earth, loose rocks thrown up, several small goblins knocked off their feet",
+  "curadoria": "pessoa caindo, sem terra rachando"
+ },
+ "Vitalidade Vazia": {
+  "p": "a warlock drawing dark energy to heal themselves, void vitality"
+ },
+ "Abraço Terrestre de Maximilian": {
+  "p": "a giant hand made of packed earth and stone rising from the ground and gripping a struggling knight, dirt crumbling from its fingers",
+  "curadoria": "demônio em vez de mão de terra"
+ },
+ "Acalmar Emoções": {
+  "p": "two groups of angry medieval peasants holding pitchforks and clubs in a village square, a soft blue mist of light drifting over them from a robed cleric's raised hand, the peasants lowering their weapons and dropping them on the cobblestones with peaceful relaxed faces",
+  "curadoria": "multidão ainda com punhos erguidos, não lê como acalmar"
+ },
+ "Alterar-se": {
+  "p": "an armored adventurer mid-transformation, one arm turning into scaled claws and gills opening on the neck, face shifting between two different appearances, rippling blue transmutation light",
+  "curadoria": "sensualizada"
+ },
+ "Aprimorar Atributo": {
+  "p": "an armored adventurer in full plate lifting a huge boulder overhead with ease, a warm golden glow of magical strength surrounding his body, rocky field",
+  "curadoria": "figura de torso nu"
+ },
+ "Arma Espiritual": {
+  "p": "a spectral glowing golden mace floating in midair with no wielder, swinging down onto a recoiling skeleton, dark forest",
+  "curadoria": "esqueleto empunha a maça, papéis invertidos"
+ },
+ "Arma Mágica": {
+  "p": "a sword glowing with arcane runes, magical enhancement"
+ },
+ "Arrombar": {
+  "p": "a locked door bursting open with magical force"
+ },
+ "Augúrio": {
+  "p": "a priest casting omens, glowing runes and bones on an altar"
+ },
+ "Aumentar/Reduzir": {
+  "p": "an adventurer growing giant and another shrinking tiny, magical size change"
+ },
+ "Aura Mágica de Nystul": {
+  "p": "a plain iron dagger on a stone table wrapped in a fake shimmering golden magical aura, illusory veil peeling at one edge revealing dull metal",
+  "curadoria": "nudez"
+ },
+ "Auxílio": {
+  "p": "threads of warm white-gold light flowing into the chests of three armored adventurers standing together, each outlined with a bright vitality glow",
+  "curadoria": "cavaleiro único posando"
+ },
+ "Boca Encantada": {
+  "p": "a large glowing magical mouth with stone lips materializing on an old dungeon wall, opening to speak, faint blue light around its edges",
+  "curadoria": "círculo rúnico na parede, sem a boca mágica"
+ },
+ "Cativar": {
+  "p": "a captivating bard holding an audience spellbound, enchanting music notes"
+ },
+ "Cegueira/Surdez": {
+  "p": "a goblin warrior clutching its face as dark shadowy mist binds over its eyes like a blindfold, stumbling blindly in a dim corridor",
+  "curadoria": "fera com fogo; nada de cegueira ou surdez"
+ },
+ "Chama Contínua": {
+  "p": "an eternal magical flame burning in a lantern"
+ },
+ "Chuva de Bolas de Neve de Snilloc": {
+  "p": "a flurry of magical white snowballs hurtling through the air and bursting into icy frost clouds over a group of small startled goblins, snowy courtyard",
+  "curadoria": "monstro de gelo domina, sem bolas voando"
+ },
+ "Conhecimento Emprestado": {
+  "p": "a mage absorbing knowledge from a glowing book"
+ },
+ "Convocar Montaria": {
+  "p": "a spectral otherworldly warhorse with a flowing silver-blue mane materializing from radiant light beside a knight, hooves glowing on the ground",
+  "curadoria": "guerreiro alado; nenhuma montaria"
+ },
+ "Corda Extradimensional": {
+  "p": "a plain knotted rope standing upright in midair in a stone dungeon chamber, its top end vanishing into a small shimmering invisible doorway of faint blue light, a robed wizard climbing the rope toward the opening",
+  "curadoria": "ponta da corda enrolada parece um laço de forca"
+ },
+ "Cordão de Flechas": {
+  "p": "four arrows stuck upright in the ground glowing with golden light, one launching itself toward a distant approaching orc, forest clearing",
+  "curadoria": "orc posando, sem flechas encantadas"
+ },
+ "Coroa da Loucura": {
+  "p": "a spectral twisted iron crown with jagged purple glow on a crazed warrior's head, eyes wild, swinging his sword at his own surprised allies",
+  "curadoria": "guerreiro posando, sem loucura"
+ },
+ "Crescer Espinhos": {
+  "p": "a wide circle of hard sharp wooden spikes and thorny brambles sprouting from the dirt of a forest path, a medieval soldier caught in the middle wincing and lifting his boot from the spikes, a druid watching from the edge",
+  "curadoria": "fogo na cena e ninguém atravessando claramente os espinhos"
+ },
+ "Deslocamento Cinético": {
+  "p": "blurring streaks of blue kinetic energy and afterimages tracing an adventurer's dash straight through a line of enemies, motion blur",
+  "curadoria": "homem de costas, sem movimento"
+ },
+ "Despedaçar": {
+  "p": "a sharp shattering sound wave breaking crystals and stone"
+ },
+ "Destruição Radiante": {
+  "p": "a weapon strike blazing with radiant light, blinding enemy"
+ },
+ "Detectar Pensamentos": {
+  "p": "a robed wizard with glowing eyes focusing on a nervous merchant across a tavern table, faint glowing blue wisps of thought rising from the merchant's head and flowing toward the wizard",
+  "curadoria": "mago lendo um livro, não lê mentes"
+ },
+ "Diabo da Poeira": {
+  "p": "a small swirling whirlwind of brown dust and sand on a rocky battlefield, debris spiraling upward, a small medieval soldier knocked back",
+  "curadoria": "dois homens lutando, sem redemoinho"
+ },
+ "Distorção Vórtice": {
+  "p": "a creature twisted through a vortex of space, teleported"
+ },
+ "Encontrar Armadilhas": {
+  "p": "a dungeon corridor where hidden pressure plates, tripwires and wall dart holes glow with red warning light, revealed before an approaching rogue",
+  "curadoria": "figura no corredor; nenhuma armadilha revelada"
+ },
+ "Escalada de Aranha": {
+  "p": "an adventurer crawling upside down across a vaulted dungeon ceiling with hands and feet clinging like a spider, faint green glow on palms",
+  "curadoria": "homem andando no chão; ninguém escalando"
+ },
+ "Escuridão": {
+  "p": "a sphere of impenetrable magical blackness swallowing half of a torchlit dungeon hall, torch flames vanishing at its edge, pure void inside",
+  "curadoria": "salão iluminado, sem esfera de trevas"
+ },
+ "Esfera Flamejante": {
+  "p": "a rolling sphere of blazing fire"
+ },
+ "Espinho Mental": {
+  "p": "a glowing violet spike of psychic energy piercing the forehead of a recoiling cultist, purple mental shockwaves rippling from his skull",
+  "curadoria": "figura encapuzada posando"
+ },
+ "Esquentar Metal": {
+  "p": "an armored knight in agony as their armor glows red hot"
+ },
+ "Flecha Ácida de Melf": {
+  "p": "a glowing green acid arrow streaking toward a target"
+ },
+ "Força Espectral": {
+  "p": "a terrified bandit cowering before a huge translucent illusory dragon made of shimmering spectral light that only he can see",
+  "curadoria": "retrato de maga alada; falta a ilusão percebida pelo alvo"
+ },
+ "Invisibilidade": {
+  "p": "an adventurer fading into invisibility, body transparent from the feet upward, only a faint shimmering outline remaining in a sunlit corridor",
+  "curadoria": "mulher flutuando, sem desaparecer"
+ },
+ "Invocar Fera": {
+  "p": "a translucent glowing green spectral bear spirit summoned beside a druid in a forest, leaves and soft natural light swirling around its body",
+  "curadoria": "criatura flamejante demoníaca, não espírito bestial"
+ },
+ "Levitação": {
+  "p": "a person floating in the air, magical levitation"
+ },
+ "Localizar Animais ou Plantas": {
+  "p": "a druid sensing nearby animals and plants with glowing trails"
+ },
+ "Localizar Objeto": {
+  "p": "a magical compass pointing to a hidden treasure"
+ },
+ "Lufada de Vento": {
+  "p": "a powerful straight line of howling wind blasting down a stone hall, cloaks and leaves swept along, small medieval soldiers pushed back",
+  "curadoria": "homem contra lobisomem, sem vento"
+ },
+ "Lâmina Flamejante": {
+  "p": "a curved scimitar blade made entirely of roaring orange fire held in a hand, flames trailing as it slashes through a dark forest",
+  "curadoria": "leão de fogo, sem lâmina"
+ },
+ "Mensageiro Animal": {
+  "p": "a small sparrow with a tiny rolled message tied to its leg flying swiftly over a forest toward a distant castle, faint green glow",
+  "curadoria": "garoto andando, sem pássaro"
+ },
+ "Nuvem de Adagas": {
+  "p": "a whirling cloud of dozens of floating spinning steel daggers in a small cube-shaped area around a goblin, blades blurring in a circle, dungeon corridor",
+  "curadoria": "cubo de metal com goblin preso, não nuvem de adagas"
+ },
+ "Oração de Cura": {
+  "p": "a group of allies healed by a glowing prayer"
+ },
+ "Paralisar Pessoa": {
+  "p": "a warrior frozen mid-swing, body rigid and locked in place by translucent glowing violet chains and bindings, sword raised but motionless",
+  "curadoria": "figura encapuzada posando"
+ },
+ "Passo Nebuloso": {
+  "p": "a puff of silvery mist where an adventurer vanishes and a second swirl of silver mist where he reappears across a ruined courtyard",
+  "curadoria": "dois homens no pátio, sem névoa"
+ },
+ "Passo Sem Rastro": {
+  "p": "a soft shadowy aura over cloaked adventurers sneaking through misty forest mud, their footsteps leaving no prints behind them",
+  "curadoria": "figura encapuzada genérica"
+ },
+ "Pele-Casca": {
+  "p": "an armored forearm and shoulder covered in rough brown tree bark plates spreading over the skin, close-up, forest background",
+  "curadoria": "nudez"
+ },
+ "Proteção Contra Veneno": {
+  "p": "a cleric touching a sick armored adventurer lying in bed, green poison vapor drawn out of his body and dissolving into a protective soft white glow around him",
+  "curadoria": "figura fantasmagórica vomitando veneno verde"
+ },
+ "Raio Ardente": {
+  "p": "three blazing beams of fire streaking across a dungeon from an outstretched hand toward three different small goblins",
+  "curadoria": "gigante de fogo, sem raios"
+ },
+ "Raio Lunar": {
+  "p": "a pale silver cylinder of moonlight beaming down from the night sky onto a snarling werewolf in a snowy forest, its form searing",
+  "curadoria": "lobisomem sem feixe de luar"
+ },
+ "Raio do Enfraquecimento": {
+  "p": "a sickly black-green ray of necrotic energy striking a muscular warrior, his sword sagging as he weakens and drops to one knee",
+  "curadoria": "guerreiro posando, sem raio"
+ },
+ "Reflexos": {
+  "p": "a robed wizard surrounded by three identical shimmering translucent illusory copies of himself, an orc warrior swinging an axe confused at the wrong copy",
+  "curadoria": "não mostra as três duplicatas ilusórias"
+ },
+ "Repouso Tranquilo": {
+  "p": "a shrouded corpse on a stone bier in a crypt, covered by a soft silver-white protective glow keeping it untouched by decay",
+  "curadoria": "corpo sensualizado, sem brilho protetor"
+ },
+ "Restauração Menor": {
+  "p": "golden light dissolving a dark cloudy film from a companion's eyes as a cleric's hand touches them, sight returning, close-up",
+  "curadoria": "figura num campo, sem cura"
+ },
+ "Sentido Feral": {
+  "p": "a hooded ranger in a brown leather tunic and green cloak kneeling in a forest with one hand on a wolf's head, eyes closed, the wolf's eyes glowing amber and a faint amber light shining from the ranger's forehead",
+  "curadoria": "ranger com uniforme militar moderno, quepe e coldre"
+ },
+ "Silêncio": {
+  "p": "a translucent sphere of absolute silence in a battle, a bard shouting soundlessly inside and a bell frozen mid-swing, sound waves stopping at its edge",
+  "curadoria": "mandala dourada abstrata; não comunica silêncio"
+ },
+ "Sopro de Dragão": {
+  "p": "a cone of roaring fire exhaled from a human adventurer's mouth like a dragon, faint draconic scales on the cheeks, small goblins engulfed",
+  "curadoria": "dragão real, não humanoide"
+ },
+ "Sugestão": {
+  "p": "faint purple hypnotic swirls drifting from a whispering mage into a city medieval guard's glazed eyes as he lowers his spear",
+  "curadoria": "retrato genérico de olhos roxos"
+ },
+ "Teia": {
+  "p": "a dungeon corridor completely filled with thick sticky white spider webs, an adventurer trapped and struggling in the strands",
+  "curadoria": "corredor vazio; sem teias"
+ },
+ "Tranca Arcana": {
+  "p": "a door sealed with glowing arcane locks"
+ },
+ "Turvar": {
+  "p": "an adventurer whose body is blurred with multiple ghostly offset outlines, an enemy's sword missing by inches",
+  "curadoria": "figura fantasmagórica genérica"
+ },
+ "Ver o Invisível": {
+  "p": "a mage seeing invisible creatures revealed in ethereal glow"
+ },
+ "Vigor Arcano": {
+  "p": "a wounded mage with closed eyes as glowing blue arcane energy flows inward from their hands, sealing cuts on their arms",
+  "curadoria": "maga caminhando; sem cura visível"
+ },
+ "Visão no Escuro": {
+  "p": "an adventurer with glowing eyes seeing through darkness"
+ },
+ "Vínculo de Proteção": {
+  "p": "a glowing golden thread of light linking a cleric and a knight chest to chest, a blow on the knight absorbed into the bond",
+  "curadoria": "retrato de sacerdote"
+ },
+ "Zona da Verdade": {
+  "p": "a medieval courtroom with a glowing golden sphere of light around a nervous prisoner, a paladin interrogating him, faint golden runes floating in the air inside the sphere",
+  "curadoria": "animais ao redor de uma luz, efeito não legível"
+ },
+ "Arma Elemental": {
+  "p": "a weapon infused with swirling elemental energy, fire and lightning"
+ },
+ "Aura de Vitalidade": {
+  "p": "a wide sphere of soft green-gold healing light radiating from a paladin, a wounded ally inside the aura with wounds closing",
+  "curadoria": "paladino posando sozinho"
+ },
+ "Bola de Fogo": {
+  "p": "a huge explosion of fire engulfing a group of enemies"
+ },
+ "Caminhar Sobre as Águas": {
+  "p": "a group of adventurers walking across the surface of a calm lake, ripples spreading under their boots as if on solid ground",
+  "curadoria": "figura na margem, não sobre a água"
+ },
+ "Celeridade": {
+  "p": "a warrior moving at incredible speed trailing afterimages and golden streaks while enemies around appear nearly frozen in time",
+  "curadoria": "homem andando, sem velocidade"
+ },
+ "Clarividência": {
+  "p": "a floating invisible-like magical eye sensor shimmering in a distant castle hall, a scrying vision of that hall shown in a mirror before a wizard",
+  "curadoria": "mulher flutuando; sem sensor/visão remota"
+ },
+ "Contramagia": {
+  "p": "an enemy wizard's forming fireball shattering into fading fragments mid-cast as a counter pulse of blue arcane energy strikes it",
+  "curadoria": "criatura azul em vez de contrafeitiço"
+ },
+ "Convocar Feérico": {
+  "p": "a mischievous fey spirit shaped like a glowing stag-horned sprite of leaves and moonlight bursting from a ring of mushrooms in a twilight forest, sparkling green and violet motes",
+  "curadoria": "sensualizada"
+ },
+ "Convocar Relâmpagos": {
+  "p": "lightning bolts striking down from a storm cloud"
+ },
+ "Crescimento de Plantas": {
+  "p": "thick vines, brambles and undergrowth rapidly bursting from the ground and engulfing a forest road, overgrown wagon wheels and tangled foliage",
+  "curadoria": "floresta normal; sem crescimento excessivo"
+ },
+ "Criar Comida e Água": {
+  "p": "a pile of plain bread loaves and barrels of clear fresh water magically appearing on the ground before a hungry group of travelers in a camp",
+  "curadoria": "maga em anel; nenhuma comida ou água"
+ },
+ "Círculo Mágico": {
+  "p": "a glowing magic circle trapping a demon"
+ },
+ "Destruição Cegante": {
+  "p": "a sword strike erupting in a blinding flash of white radiant light on an ogre, the creature reeling with eyes covered",
+  "curadoria": "ogro posando, sem clarão"
+ },
+ "Dissipar Magia": {
+  "p": "a glowing magical barrier around a chest unraveling into fading sparks and dissolving threads as a pulse of pale blue energy hits it",
+  "curadoria": "mulher posando, sem dissipação"
+ },
+ "Erupção de Terra": {
+  "p": "a huge geyser of brown dirt, mud and grey rocks bursting straight up from a cracked grassy field, medieval soldiers tossed into the air among falling clods of earth, a robed wizard pointing at it from a hill",
+  "curadoria": "parece explosão de fogo, não terra e pedras"
+ },
+ "Falar com Mortos": {
+  "p": "a necromancer speaking with a spectral corpse"
+ },
+ "Falar com Plantas": {
+  "p": "a druid communicating with a sentient tree"
+ },
+ "Flecha Relâmpago": {
+  "p": "an arrow mid-flight transforming into a crackling blue lightning bolt, striking an orc and arcing to nearby enemies",
+  "curadoria": "orc posando, sem flecha"
+ },
+ "Fome de Hadar": {
+  "p": "a sphere of absolute black void with frost-rimed edges, pale grasping tentacles reaching from it toward small screaming adventurers trapped inside",
+  "curadoria": "mulher domina a cena"
+ },
+ "Forma Gasosa": {
+  "p": "an adventurer's body dissolving into a drifting cloud of pale grey mist, the lower half already vapor, slipping under a door crack",
+  "curadoria": "porta e nuvem, transformação pouco clara"
+ },
+ "Fortaleza do Intelecto": {
+  "p": "a translucent golden fortress-shaped shield around an adventurer's head deflecting jagged purple psychic tendrils from a small distant mind flayer",
+  "curadoria": "devorador de mentes domina, papéis invertidos"
+ },
+ "Glifo de Proteção": {
+  "p": "an intricate circular arcane rune glowing faintly golden inscribed on the floor of a treasure vault doorway, geometric magical sigils, a thief stepping onto it as the rune flares",
+  "curadoria": "símbolo parece cruz cristã sobre caixão"
+ },
+ "Guardiões Espirituais": {
+  "p": "a swirling ring of glowing angelic spirits with radiant wings circling around a small cleric, enemies inside the ring recoiling",
+  "curadoria": "sacerdote alado posando"
+ },
+ "Imagem Maior": {
+  "p": "a huge realistic illusory dragon made of shimmering light appearing in a mountain pass, frightened medieval soldiers fleeing before it",
+  "curadoria": "círculo mágico; sem ilusão de monstro"
+ },
+ "Indetectável": {
+  "p": "a cloaked adventurer shielded from divination"
+ },
+ "Inimigos por Toda Parte": {
+  "p": "a confused orc warrior swinging his axe at his own allies, eyes glazed with swirling violet light, allies seen as threatening shadows",
+  "curadoria": "retrato genérico de orc"
+ },
+ "Invocar Animais": {
+  "p": "a pack of translucent spectral wolves made of pale green spirit light bounding out of the mist in a forest, surrounding a band of enemies",
+  "curadoria": "lobisomem com espada; sem matilha espectral"
+ },
+ "Invocar Barragem": {
+  "p": "a cone of dozens of spectral glowing swords and arrows launched forward, raining down on a charging horde, stormy field",
+  "curadoria": "guerreiro monstruoso domina"
+ },
+ "Invocar Morto-Vivo": {
+  "p": "undead skeletons rising from the ground"
+ },
+ "Lentidão": {
+  "p": "six medieval soldiers inside a shimmering cube of distorted air, moving sluggishly with smeared ghostly afterimages, dust particles and droplets frozen midair around them",
+  "curadoria": "soldados apenas marchando, sem efeito de lentidão"
+ },
+ "Luz do Dia": {
+  "p": "a huge radiant sphere of warm white sunlight filling a dark underground cavern with daylight, bright sunbeams flooding the rock walls, goblins shielding their eyes",
+  "curadoria": "esfera parece lua cheia"
+ },
+ "Línguas": {
+  "p": "glowing translucent ribbons of shifting runic symbols flowing between the mouths and ears of two travelers of different races conversing",
+  "curadoria": "elfas posando, sem símbolos de idioma"
+ },
+ "Manto do Cruzado": {
+  "p": "a wide golden radiant aura spreading over several allies, their swords glowing with holy light as they strike, a paladin at center",
+  "curadoria": "paladino posando sozinho"
+ },
+ "Medo": {
+  "p": "a cone of ghostly terror washing over a band of medieval soldiers who drop their weapons and flee screaming, spectral skull-faced phantoms looming in pale blue mist",
+  "curadoria": "figura sombria posando; não há cone de terror nem criaturas fugindo"
+ },
+ "Mesclar-se às Rochas": {
+  "p": "a large grey boulder in a mountain pass with an armored adventurer half sunk into its surface, his face, one shoulder and one hand protruding from the stone, the rest of his body turned to grey rock texture, goblins searching nearby",
+  "curadoria": "aventureiro pulando de uma rocha, não se fundindo à pedra"
+ },
+ "Meteoros Momentâneos de Melf": {
+  "p": "six small blazing meteors orbiting in a ring, two streaking away with fiery trails to explode against distant goblins, night battlefield",
+  "curadoria": "demônio de fogo domina"
+ },
+ "Montaria Fantasmagórica": {
+  "p": "a ghostly spectral horse galloping at night"
+ },
+ "Mortalha Espiritual": {
+  "p": "translucent ghostly spirits of the dead swirling in a tight circle, pale blue and violet souls lashing at an adjacent enemy",
+  "curadoria": "figura encapuzada posando"
+ },
+ "Muralha de Vento": {
+  "p": "a towering curtain of howling wind rising from the ground, spirals of dust and leaves, arrows snapping and veering away from it",
+  "curadoria": "homem posando, sem muralha"
+ },
+ "Nevasca": {
+  "p": "a dense column of driving sleet and freezing rain pouring down over a medieval tent camp at night, campfires hissing out into smoke, ground glazed with slick ice, medieval soldiers slipping and falling, grey storm clouds above",
+  "curadoria": "torre domina a cena, neve comum e fogueiras acesas contradizem a magia"
+ },
+ "Nuvem Fétida": {
+  "p": "a huge sphere of sickly yellow nauseating gas rolling over a muddy battlefield, small orc warriors doubled over retching inside",
+  "curadoria": "bomba metálica, sem gás"
+ },
+ "Padrão Hipnótico": {
+  "p": "a mesmerizing swirling pattern of colorful light"
+ },
+ "Palavra Curativa em Massa": {
+  "p": "soft golden healing light bathing six wounded adventurers on a battlefield at once, a single radiant word-pulse spreading outward, wounds closing",
+  "curadoria": "um só corpo e raio, sem cura em grupo"
+ },
+ "Pequeno Refúgio de Leomund": {
+  "p": "a translucent shimmering hemispherical dome of force over adventurers resting by a campfire, a raging snowstorm and prowling wolves kept outside",
+  "curadoria": "mostra uma cabana de madeira; a magia é um domo de força"
+ },
+ "Piscar": {
+  "p": "a translucent flickering blue silhouette of an adventurer half vanished into the ethereal plane, an orc's sword slicing through empty air where he stood, ruined courtyard",
+  "curadoria": "personagem genérico posando, sem efeito de piscar"
+ },
+ "Proteção Contra Energia": {
+  "p": "a shield absorbing fire and lightning"
+ },
+ "Relâmpago": {
+  "p": "a robed wizard on a hillside firing a straight horizontal bolt of crackling blue-white lightning from his outstretched hand, the long line of lightning piercing through a row of charging orcs, sparks and scorched earth",
+  "curadoria": "raio comum do céu, não uma linha disparada pelo conjurador"
+ },
+ "Remeter": {
+  "p": "a robed wizard in a stone tower whispering into a glowing blue wisp of light, the wisp streaking across mountains and forests at night to a distant ranger by a campfire who looks up startled, a thin glowing trail connecting them",
+  "curadoria": "apenas texto sem sentido escrito na imagem"
+ },
+ "Remover Maldição": {
+  "p": "black cursed chains and glowing purple runes shattering into golden sparks around a kneeling man, a small cleric's glowing palm on his forehead, temple interior",
+  "curadoria": "sem correntes/runas se quebrando, figura ajoelhada genérica"
+ },
+ "Respirar na Água": {
+  "p": "three fully armored adventurers walking on a sandy sea floor among kelp and ancient ruins, each surrounded by a faint glowing bubble of blue magic around the head, streams of air bubbles rising, sunbeams from the surface",
+  "curadoria": "figura feminina com roupa reveladora e equipamento moderno de mergulho"
+ },
+ "Revivificar": {
+  "p": "a glowing golden soul light descending back into a fallen warrior's chest on a battlefield, a small cleric's hand pressing down, the warrior gasping awake",
+  "curadoria": "apenas homem deitado, sem clérigo nem alma retornando"
+ },
+ "Rogar Maldição": {
+  "p": "a hooded warlock's hand gripping a medieval soldier's shoulder, sickly purple curse runes spreading over the soldier's armor and skin like dark veins, the soldier staggering and weakened, dim crypt interior",
+  "curadoria": "retrato genérico de bruxa com foco sensual, sem mostrar a maldição"
+ },
+ "Simular Morte": {
+  "p": "a robed cleric touching the forehead of a calm armored adventurer lying on a stone floor, his skin turning ashen grey and still as death, faint silver mist of magic over his closed eyes, companions watching quietly",
+  "curadoria": "apenas um cadáver, sem indicação do efeito mágico"
+ },
+ "Sinal de Esperança": {
+  "p": "a radiant golden beacon of hope shining in the sky above a battered small group of adventurers, each wrapped in a soft golden protective glow, dark battlefield",
+  "curadoria": "grupo posando, figura dourada genérica domina"
+ },
+ "Toque Vampírico": {
+  "p": "a warlock's shadow-wreathed hand gripping a goblin's arm, thin red-black wisps of life energy flowing from the withering grey goblin up into the warlock's glowing hand, dark dungeon corridor",
+  "curadoria": "vampiro lambendo sangue do braço, não é o efeito da magia e beira o gore"
+ },
+ "Transferência de Vida": {
+  "p": "a bright stream of crimson-gold life energy flowing from a pale kneeling cleric into a wounded fighter who rises healed, battlefield dusk",
+  "curadoria": "figura alada ajoelhada sem aliado recebendo vida"
+ },
+ "Voo": {
+  "p": "an adventurer flying through the sky"
+ },
+ "Arca Secreta de Leomund": {
+  "p": "an ornate treasure chest dissolving into a shimmering ethereal rift beside a tiny identical miniature chest held in a wizard's palm, glowing tether between them",
+  "curadoria": "fada minúscula na mão em vez de réplica do baú; baú não some"
+ },
+ "Assassino Fantasmagórico": {
+  "p": "a terrified man facing a towering shadowy nightmare creature made of his deepest fears, only he can see it, psychic horror"
+ },
+ "Aura de Pureza": {
+  "p": "a wide sphere of clear white-blue light radiating from a paladin, green poison fumes and sickness vapors dissolving at its edge around protected allies",
+  "curadoria": "personagem genérica; aura protetora e venenos não aparecem"
+ },
+ "Aura de Vida": {
+  "p": "a wide warm golden sphere of light around a paladin, a fallen ally inside rising from the ground, black necrotic tendrils repelled at the sphere's edge",
+  "curadoria": "personagem posando, sem aura nem aliado se erguendo"
+ },
+ "Banimento": {
+  "p": "a swirling violet portal tearing open in the air, a horned demon being sucked into it and vanishing, a small cleric raising a holy symbol",
+  "curadoria": "mostra um avião"
+ },
+ "Compulsão": {
+  "p": "several medieval soldiers forced to march in one direction against their will, glowing purple strings pulling them like puppets"
+ },
+ "Confusão": {
+  "p": "a sphere of swirling violet confusion over a group of bandits, one wandering aimlessly, one striking his ally, one staring blankly, spiraling purple light around their heads",
+  "curadoria": "sensualizada"
+ },
+ "Controlar Água": {
+  "p": "a wide river magically parted in two, tall walls of blue water standing on both sides of a dry muddy riverbed, a robed druid with raised arms at the edge, fish visible inside the water walls",
+  "curadoria": "rio comum com cachoeiras, a água não está partida"
+ },
+ "Convocar Elemental": {
+  "p": "a huge elemental spirit of fire, water, earth and air bursting from a glowing summoning circle"
+ },
+ "Cão Fiel de Mordenkainen": {
+  "p": "an invisible spectral guardian hound, only faintly visible, barking and biting an intruder at a camp entrance at night"
+ },
+ "Defensor da Fé": {
+  "p": "a huge translucent golden knight guardian with a radiant greatsword hovering before a temple door, an attacking bandit struck by its light",
+  "curadoria": "figura pequena na porta; falta o guardião espectral grande"
+ },
+ "Destruição Atordoante": {
+  "p": "an ogre reeling dazed as violet psychic force bursts from a sword strike against its head, swirling stars and ripples around its skull",
+  "curadoria": "guerreiro posando sem alvo atordoado"
+ },
+ "Dominar Fera": {
+  "p": "a druid with glowing eyes telepathically controlling a huge brown bear, green mental tether"
+ },
+ "Enfeitiçar Monstro": {
+  "p": "a huge fierce owlbear with feathered head and bear body sitting calmly, pink enchantment glow in its eyes and faint pink sparkles around its head, armored adventurers standing unharmed beside it in a dark forest",
+  "curadoria": "coruja comum e fofa em vez de um monstro"
+ },
+ "Escudo Ardente": {
+  "p": "a thin shell of flickering flames wrapped around a mage's body, half fiery orange and half icy blue, a small goblin scorched as it strikes",
+  "curadoria": "goblin ao lado de fogueira, sem escudo de chamas"
+ },
+ "Esfera Resiliente de Otiluke": {
+  "p": "a creature trapped inside a perfect shimmering transparent sphere of force, pounding on the walls"
+ },
+ "Esfera Vitriólica": {
+  "p": "a glowing emerald orb of acid exploding in a splash of corrosive green acid over enemies"
+ },
+ "Fabricar": {
+  "p": "a pile of raw logs and iron ore transforming into a finished wooden cart with iron fittings, glowing arcane lines tracing the new shape, workshop",
+  "curadoria": "túnel de mina com troncos, sem transformação"
+ },
+ "Fonte do Luar": {
+  "p": "a pale beam of silver moonlight flashing from a glowing druid's body into a werewolf's eyes, the beast reeling blinded, crescent moon over night forest",
+  "curadoria": "druida posando, sem feixe de luar"
+ },
+ "Inseto Gigante": {
+  "p": "a giant centipede, spider and wasp spirits summoned from glowing green magic, monstrous insects"
+ },
+ "Invisibilidade Maior": {
+  "p": "a shimmering transparent outline of a rogue barely visible like heat haze, two daggers seemingly floating in the air stabbing a bewildered medieval guard in a torchlit castle hallway",
+  "curadoria": "guarda visível segurando espadas, sem invisibilidade"
+ },
+ "Invocar Aberração": {
+  "p": "a tentacled aberrant spirit, beholder-like eye creature emerging from a rift in reality, psychic"
+ },
+ "Invocar Constructo": {
+  "p": "a spectral stone and metal construct golem summoned from glowing runes"
+ },
+ "Invocar Elementais Menores": {
+  "p": "small elemental spirits of fire, frost, lightning and acid swirling in a ring around a warrior, empowering his sword strike on an enemy",
+  "curadoria": "só fogo ao redor; faltam espíritos elementais variados"
+ },
+ "Invocar Seres da Floresta": {
+  "p": "a robed druid standing in a forest clearing surrounded by a swirling ring of glowing green leaves, petals and tiny luminous animal spirits, an orc stepping into the ring and being lashed by thorny vines",
+  "curadoria": "fadas com roupas reveladoras e sensualizadas, sem a emanação ao redor do conjurador"
+ },
+ "Localizar Criatura": {
+  "p": "a glowing thread of golden light stretching across wooded hills from a small ranger's outstretched hand to a distant hidden owlbear among trees",
+  "curadoria": "urso posando, sem fio de localização"
+ },
+ "Malogro": {
+  "p": "a wave of black necrotic energy withering a field of plants into dry grey husks, an orc in its path shriveling with cracked desiccated skin",
+  "curadoria": "orc posando, sem murchamento"
+ },
+ "Moldar Rochas": {
+  "p": "a stone wall flowing like soft clay into a rough new doorway, glowing handprints sunk into the reshaped rock, dungeon chamber",
+  "curadoria": "mão brilhante e pessoa deitada, confuso"
+ },
+ "Movimentação Livre": {
+  "p": "thick spider webs and iron chains sliding harmlessly off a faint golden aura around an adventurer striding freely through them, swamp mud beneath",
+  "curadoria": "aranha gigante domina"
+ },
+ "Muralha de Fogo": {
+  "p": "a long towering wall of roaring orange flames splitting a battlefield in two, small enemies recoiling from the heat on one side",
+  "curadoria": "criatura de fogo em vez de muralha"
+ },
+ "Olho Arcano": {
+  "p": "a small floating translucent glowing magical eye drifting through a dark dungeon corridor, scouting past sleeping goblins",
+  "curadoria": "figura fantasmagórica, sem olho"
+ },
+ "Pele-Rocha": {
+  "p": "a warrior whose skin is rough grey granite, arrows and sword blades bouncing off and shattering against the stony body",
+  "curadoria": "guerreira sem pele de pedra"
+ },
+ "Polimorfia": {
+  "p": "a fierce warrior mid-transformation into a harmless sheep, swirling transmutation magic"
+ },
+ "Porta Dimensional": {
+  "p": "a mage vanishing in a swirl of violet light and simultaneously reappearing atop a distant castle tower, two linked shimmering portals",
+  "curadoria": "figura numa porta comum; sem teleporte"
+ },
+ "Presságio": {
+  "p": "a glowing omen in swirling smoke above a stone altar, a ghostly sign of weal and woe, divine eyes glowing in the clouds, small cleric kneeling",
+  "curadoria": "rosto genérico domina, presságio pouco claro"
+ },
+ "Proteção Contra a Morte": {
+  "p": "a glowing golden ward shimmering around a wounded warrior, a skeletal hand of black deathly energy reaching for him and recoiling from the ward",
+  "curadoria": "figura caveira genérica"
+ },
+ "Santuário Particular de Mordenkainen": {
+  "p": "a stone room sealed by glowing translucent blue walls, floating scrying eyes and teleport sparks fizzling against the barrier outside",
+  "curadoria": "corredor azul vazio, sem barreira"
+ },
+ "Tempestade Glacial": {
+  "p": "a violent hailstorm of huge jagged ice chunks pounding a circle of battlefield from dark clouds, small medieval soldiers knocked down, frost spreading",
+  "curadoria": "soldados caídos, sem chuva de granizo"
+ },
+ "Tentáculos Negros de Evard": {
+  "p": "dozens of writhing black rubbery tentacles bursting from cracked dungeon floor in a square area, grabbing and crushing small armored goblins",
+  "curadoria": "nudez, mulher sexualizada domina"
+ },
+ "Terreno Alucinatório": {
+  "p": "a wagon of medieval travelers on a grassy plain stopping in front of what looks like a deep rocky chasm, the chasm shimmering and semi-transparent, the solid grassy ground faintly visible through it, a robed illusionist hiding behind a tree",
+  "curadoria": "só uma paisagem comum, ilusão não aparece"
+ },
+ "Vinha Agarradora": {
+  "p": "a giant thorny green vine bursting from the muddy ground and coiling around a medieval soldier's waist, dragging him across the mud toward its base, his sword falling from his hand",
+  "curadoria": "vinha em forma de anel, não agarra ninguém"
+ },
+ "Aljava Veloz": {
+  "p": "a hooded medieval ranger in leather armor drawing a longbow and firing two arrows in quick succession, glowing magical arrows appearing in his quiver by themselves, forest clearing",
+  "curadoria": "arqueiro com boné e roupa militar moderna, disparo parece tiro"
+ },
+ "Animar Objetos": {
+  "p": "swords, chairs, books and an empty suit of armor flying to life in a glowing swarm and attacking small adventurers in a library",
+  "curadoria": "homem com asas, objetos não animados"
+ },
+ "Coluna de Chamas": {
+  "p": "a massive vertical column of holy fire and radiant light crashing down from the sky onto a group of undead, ground scorched",
+  "curadoria": "personagem no portal com chama mínima; falta coluna de fogo"
+ },
+ "Comunhão": {
+  "p": "a priest kneeling before a radiant divine figure in the clouds, receiving answers"
+ },
+ "Comunhão com a Natureza": {
+  "p": "a druid with hands on ancient tree roots, sensing the landscape, glowing veins of nature"
+ },
+ "Cone de Frio": {
+  "p": "a wide cone of blasting frost and icy wind sweeping across a group of orcs, the nearest freezing into ice statues, snow swirling",
+  "curadoria": "estátuas de gelo, sem cone de frio"
+ },
+ "Consagrar": {
+  "p": "a sacred ground consecrated by golden light, holy runes on the earth"
+ },
+ "Contato Extraplanar": {
+  "p": "a wizard in trance reaching toward a vast cosmic entity of stars and countless eyes in the void, mind cracking with psychic light",
+  "curadoria": "retrato com círculos; falta a entidade de outro plano"
+ },
+ "Contágio": {
+  "p": "a necromancer's touch on a victim's arm spreading sickly green rot and pustules over his skin, poisonous green mist rising",
+  "curadoria": "mulher com chifres; sem doença"
+ },
+ "Convocar Celestial": {
+  "p": "a radiant angelic spirit with wings summoned from heaven"
+ },
+ "Criar Passagem": {
+  "p": "a solid stone castle wall with a perfectly cut glowing tunnel opening through it, edges shimmering with magic, adventurers stepping through",
+  "curadoria": "túnel comum; sem passagem mágica numa parede"
+ },
+ "Criação": {
+  "p": "shadowy material swirling from a dark rift and solidifying into a solid iron chest and a coil of rope, half-formed with wisps of shadow",
+  "curadoria": "figura encapuzada genérica"
+ },
+ "Curar Ferimentos em Massa": {
+  "p": "a wave of golden-green healing energy radiating from a point among six wounded medieval soldiers, wounds closing as they rise",
+  "curadoria": "pessoas num salão; sem cura"
+ },
+ "Círculo de Poder": {
+  "p": "a translucent golden dome of light around a paladin and three allies in a ruined temple, a fireball bursting harmlessly against the outside of the dome, flames splashing away from its surface",
+  "curadoria": "a cúpula virou um edifício dourado, sem efeito de proteção"
+ },
+ "Círculo de Teleporte": {
+  "p": "a glowing permanent teleportation circle of runes on a stone floor, adventurers stepping in"
+ },
+ "Cúpula Antivida": {
+  "p": "a shimmering translucent dome of force around a small cleric, wolves and a troll outside pressing against its surface unable to pass",
+  "curadoria": "lobo dentro da cúpula, papéis invertidos"
+ },
+ "Despertar": {
+  "p": "an old oak tree opening glowing eyes and a face in its bark beside a wolf with awakened intelligent eyes, druid's hand on the tree",
+  "curadoria": "duas mulheres; sem fera ou planta despertada"
+ },
+ "Despistar": {
+  "p": "an illusory duplicate of a rogue standing still before medieval guards while the real rogue, faintly transparent and invisible, sneaks away behind them",
+  "curadoria": "mostra tênis modernos"
+ },
+ "Destruição Banidora": {
+  "p": "a swirling radiant rift sucking a demon away from the battlefield after a glowing sword strike, the fiend stretching and vanishing",
+  "curadoria": "cavaleiro sombrio posando, sem banimento"
+ },
+ "Dissipar o Bem e o Mal": {
+  "p": "a shrieking fiend being driven back through a glowing planar rift by white-gold holy light from a small cleric's raised holy symbol",
+  "curadoria": "mostra um carro"
+ },
+ "Dominar Pessoa": {
+  "p": "a robed sorcerer with a raised glowing hand, violet strands of light linking his fingers to the head of a medieval soldier with glowing violet eyes who turns his spear against his own comrades",
+  "curadoria": "retrato genérico de rosto, sem mostrar o controle"
+ },
+ "Estática Sináptica": {
+  "p": "a burst of crackling violet psychic energy exploding in the middle of a group of bandits, the bandits clutching their heads and staggering, violet static sparks dancing around their heads, night village",
+  "curadoria": "cérebros flutuando, imagem bizarra que não mostra criaturas afetadas"
+ },
+ "Golpe de Arço": {
+  "p": "a blurred armored warrior leaving afterimages as he flashes between five orcs, five bright steel slashes striking each orc at the same moment, glowing trails connecting their positions, battlefield",
+  "curadoria": "um guerreiro com cinco espadas em leque, sem os cinco inimigos"
+ },
+ "Invocar Dragão": {
+  "p": "a large translucent spectral dragon with chromatic scales materializing from a burst of magic, wings spread, breath building in its jaws",
+  "curadoria": "mulher alada em vez de dragão"
+ },
+ "Invocar Elemental": {
+  "p": "a towering spirit of living fire and churning stone rising from a glowing summoning circle on rocky ground, flames and boulders forming its massive body, no human features",
+  "curadoria": "sensualizada"
+ },
+ "Invocar Saraivada": {
+  "p": "hundreds of spectral glowing arrows raining down from the sky in a wide circle onto an enemy army, then fading away",
+  "curadoria": "fera domina, sem chuva de flechas"
+ },
+ "Lendas e Histórias": {
+  "p": "a sage reading glowing legends from an ancient artifact"
+ },
+ "Ligação Telepática de Rary": {
+  "p": "eight armored adventurers standing in different places across a ruined fortress, thin glowing violet threads of light linking their foreheads into a web, each with a faint violet glow around the head",
+  "curadoria": "crianças em estilo cartoon em vez de aventureiros"
+ },
+ "Missão": {
+  "p": "a glowing magical command binding a knight, golden chains of oath wrapping his body and rune circle above him, knight kneeling",
+  "curadoria": "mulher alada; sem comando mágico vinculando um alvo"
+ },
+ "Modificar Memória": {
+  "p": "shimmering memory fragments like glass shards floating out of a dazed man's head and being rearranged by glowing violet threads",
+  "curadoria": "mulher dentro de moldura; sem memórias alteradas"
+ },
+ "Muralha de Energia": {
+  "p": "a faint shimmering transparent wall of force blocking a castle corridor, medieval soldiers with swords and shields slamming against it and stopped cold, ripples spreading from the impacts",
+  "curadoria": "soldados parecem disparar armas de fogo"
+ },
+ "Muralha de Pedra": {
+  "p": "a massive wall of solid stone panels erupting from the ground across a battlefield, rocks flying, cavalry halted before it",
+  "curadoria": "parede de prédio comum; sem muralha surgindo"
+ },
+ "Mão de Bigby": {
+  "p": "a giant glowing blue translucent hand of magical force with no arm or body attached rising from the forest floor, its fingers closed around an ogre and lifting it off the ground",
+  "curadoria": "criatura humanoide azul em vez de uma mão gigante"
+ },
+ "Névoa Mortal": {
+  "p": "a thick rolling sphere of poisonous yellow-green fog spreading over a battlefield, small medieval soldiers choking and collapsing inside",
+  "curadoria": "soldado domina, névoa pouco visível"
+ },
+ "Onda Destrutiva": {
+  "p": "a ring-shaped shockwave of thunder and radiant light bursting outward from a hammer slammed into the ground, enemies knocked prone",
+  "curadoria": "homem caído, sem onda de choque em anel"
+ },
+ "Paralisar Monstro": {
+  "p": "a huge troll frozen mid-charge, wrapped in glowing purple magical bonds, motionless and rigid in a forest clearing",
+  "curadoria": "mulher roxa em vez de monstro paralisado"
+ },
+ "Passo Arbóreo": {
+  "p": "two oak trees with glowing green bark portals, a druid stepping into one trunk and emerging from the other far away",
+  "curadoria": "criatura cervídea em vez de passagem por árvores"
+ },
+ "Praga de Insetos": {
+  "p": "a huge swirling swarm of locusts and biting insects filling a sphere over a field, small medieval soldiers swatting and covering their faces",
+  "curadoria": "homem domina, enxame pouco visível"
+ },
+ "Presença Régia de Yolande": {
+  "p": "a regal queen radiating a golden aura of majesty, surrounding enemies bowing, kneeling and being pushed back",
+  "curadoria": "figura ajoelhada, papéis invertidos"
+ },
+ "Reencarnar": {
+  "p": "a robed druid kneeling beside a stone burial mound at dawn, green and gold swirling leaves and light rising from the mound, a fully clothed young dwarf adventurer in a brown leather coat and hood sitting up from the leaves and looking at his own hands",
+  "curadoria": "silhueta feminina luminosa com contorno de corpo nu; novo corpo não aparece"
+ },
+ "Restauração Maior": {
+  "p": "stone crumbling away from a petrified hero's body and a dark purple curse fleeing into golden light, a small cleric touching him",
+  "curadoria": "figura encapuzada genérica"
+ },
+ "Reviver os Mortos": {
+  "p": "a fully armored dead knight lying on a stone slab in a temple, golden divine light pouring down onto his chest as he opens his eyes and draws breath, a robed priest raising his hands beside him",
+  "curadoria": "cabeça decepada sobre o altar, macabro"
+ },
+ "Similaridade": {
+  "p": "three armored adventurers walking through a city gate past a medieval soldier, a thin violet shimmer outlining each adventurer, their violet translucent reflections in a puddle showing them as hooded monks in plain brown robes",
+  "curadoria": "figuras femininas sensualizadas e nenhuma ilusão visível"
+ },
+ "Sonho": {
+  "p": "a mage entering a sleeping person's dream, ethereal dreamscape"
+ },
+ "Telecinese": {
+  "p": "a mage levitating a huge boulder and a medieval soldier with telekinetic force"
+ },
+ "Tempestade Radiante de Jallarzi": {
+  "p": "a cylinder of searing white radiant light and thunder crashing down over a group of enemies, blinding flashes and crackling bolts",
+  "curadoria": "mostra um cano/canhão"
+ },
+ "Vidência": {
+  "p": "a crystal ball showing a distant hero, scrying eye"
+ },
+ "Âncora Planar": {
+  "p": "a planar binding circle trapping a demon with glowing chains"
+ },
+ "Aliado Extraplanar": {
+  "p": "a radiant winged celestial servant descending through a glowing golden planar rift onto a stone summoning circle, bowing to a small adventurer below",
+  "curadoria": "mostra um avião, sem criatura extraplanar"
+ },
+ "Banquete de Heróis": {
+  "p": "a long magical banquet table overflowing with glowing golden dishes, roast meats, fruit and goblets, twelve armored heroes feasting under floating warm lights",
+  "curadoria": "mulher sozinha com prato de carne vermelha, sem banquete"
+ },
+ "Barreira de Lâminas": {
+  "p": "a towering circular wall of thousands of spinning silver steel blades whirling in a vortex, sparks flying, small goblins recoiling",
+  "curadoria": "cavaleiro domina, lâminas não visíveis"
+ },
+ "Caldeirão Borbulhante de Tasha": {
+  "p": "a witch's bubbling cauldron of glowing potions"
+ },
+ "Caminhar no Vento": {
+  "p": "several adventurers dissolving into wispy white cloud forms, misty trails streaming behind them as they fly swiftly over mountain peaks",
+  "curadoria": "mulher com asas cor-de-rosa, não forma gasosa"
+ },
+ "Contingência": {
+  "p": "a mage setting a contingent spell triggered by a condition, glowing runes"
+ },
+ "Corrente de Relâmpagos": {
+  "p": "a chain of lightning arcing between several enemies"
+ },
+ "Criar Mortos-Vivos": {
+  "p": "three pale clawed ghouls clawing their way out of graves in a moonlit cemetery, green necrotic mist rising from the opened earth",
+  "curadoria": "figura alada domina, sem mortos-vivos"
+ },
+ "Cura Completa": {
+  "p": "an armored warrior in dented plate armor lying on a stone floor, a column of warm golden healing light pouring down onto his chest, glowing motes sealing the cracks in his armor as he begins to lift his head, ruined chapel",
+  "curadoria": "guerreiro sem camisa coberto de sangue, gore excessivo"
+ },
+ "Círculo da Morte": {
+  "p": "a huge expanding sphere of black and sickly green negative energy bursting across a battlefield, medieval soldiers withering and collapsing inside its shockwave",
+  "curadoria": "mulher segurando orbes azuis, sem esfera necrótica"
+ },
+ "Dança Irresistível de Otto": {
+  "p": "a burly armored orc warrior dancing comically against his will, arms flailing and legs kicking, glowing golden musical notes swirling around him, his axe dropped on the floor, tavern interior",
+  "curadoria": "figura feminina sensualizada com roupa reveladora"
+ },
+ "De Carne para Pedra": {
+  "p": "a medieval soldier frozen mid-stride, his legs and lower body already turned into cracked grey granite statue stone while his chest and arms are still flesh, grey petrification creeping upward over his armor, a robed wizard pointing at him from the background, green-grey magic",
+  "curadoria": "3a revisao: sem transformacao visivel em pedra"
+ },
+ "Desintegrar": {
+  "p": "a thin bright green ray shooting from a robed wizard's fingertip across a dungeon hall and striking an armored orc, the orc's body crumbling into a cloud of fine grey dust and floating ash",
+  "curadoria": "orc segurando um sabre de luz verde, não mostra desintegração"
+ },
+ "Encontrar o Caminho": {
+  "p": "a glowing trail of golden light floating over winding forest paths and crossroads, pointing adventurers toward a distant castle on the horizon",
+  "curadoria": "corredor comum, sem magia de orientação"
+ },
+ "Esfera Congelante de Otiluke": {
+  "p": "a frozen sphere exploding into frost, enemies frozen"
+ },
+ "Globo de Invulnerabilidade": {
+  "p": "a shimmering translucent dome of pale blue force around a wizard, incoming fireballs and lightning bolts shattering harmlessly against its surface",
+  "curadoria": "globo terrestre de mesa, não barreira"
+ },
+ "Ilusão Programada": {
+  "p": "a stone dungeon doorway where an intruder steps on a threshold and a giant illusory roaring dragon suddenly materializes, semi-transparent and shimmering",
+  "curadoria": "figura encapuzada genérica"
+ },
+ "Invocar Feérico": {
+  "p": "a glowing ring of mushrooms and swirling green fey light in a moonlit forest, a large antlered fey stag spirit with glowing eyes stepping out of the light toward a robed druid",
+  "curadoria": "retrato genérico de mulher elfa com decote, sem invocação"
+ },
+ "Invocar Ínfero": {
+  "p": "a fiend demon summoned from hellfire"
+ },
+ "Invocação Instantânea de Drawmij": {
+  "p": "a longsword materializing in a flash of blue sparkles into an outstretched hand, a glowing sapphire crushed in the other hand releasing light",
+  "curadoria": "mão com sigilo, sem objeto convocado"
+ },
+ "Mau Olhado": {
+  "p": "a warlock's evil eye cursing an enemy"
+ },
+ "Moléstia": {
+  "p": "a dark cloud of sickly green rot and black necrotic veins spreading over a withering armored orc, disease wisps draining from it",
+  "curadoria": "nudez, homem nu"
+ },
+ "Mover Terra": {
+  "p": "the ground of a field heaving and reshaping, soil rising into an earthen wall and a trench opening, clods of earth flowing like liquid",
+  "curadoria": "globo em poça verde, efeito errado"
+ },
+ "Muralha de Espinhos": {
+  "p": "a dense wall of thick brambles covered in long needle-like thorns blocking a forest road, a small medieval soldier tangled at its edge",
+  "curadoria": "caminho de floresta, sem muralha de espinhos"
+ },
+ "Muralha de Gelo": {
+  "p": "a towering translucent wall of blue ice rising across a snowy pass, frost mist pouring off it, charging barbarians stopped before it",
+  "curadoria": "retrato em salão gelado, sem muralha"
+ },
+ "Palavra de Regresso": {
+  "p": "a group of adventurers dissolving into columns of golden light and reappearing at the altar of a distant sunlit temple sanctuary",
+  "curadoria": "retrato de freira, sem teleporte"
+ },
+ "Portais Arcanos": {
+  "p": "two glowing blue ring portals standing upright on either side of a chasm, a small adventurer stepping into one and emerging from the other",
+  "curadoria": "pernas gigantes, sem portais"
+ },
+ "Proibição": {
+  "p": "a temple courtyard under a shimmering dome of runic wards, a teleporting fiend shattering against the barrier in violet sparks",
+  "curadoria": "salão com figura, sem barreira"
+ },
+ "Proteger Fortaleza": {
+  "p": "a stone fortress interior hallway filled with drifting magical fog, glowing arcane runes on every door, ghostly webs sealing the stairs, a shimmering ward of blue sigils over the walls at night",
+  "curadoria": "castelo comum, sem proteções mágicas visíveis"
+ },
+ "Raio Solar": {
+  "p": "a robed cleric firing a narrow straight beam of blazing white-gold sunlight from an outstretched hand across a dark cavern, the beam striking a group of shrieking ghouls who are blinded and burning",
+  "curadoria": "apenas raio de sol natural numa caverna, não é ataque"
+ },
+ "Receptáculo Arcano": {
+  "p": "a robed necromancer slumped motionless in a chair, a ghostly blue soul streaming out of his body into a glowing gemstone held on a pedestal, his faint face visible inside the gem",
+  "curadoria": "só uma gema, sem alma nem corpo do conjurador"
+ },
+ "Sugestão em Massa": {
+  "p": "a crowd under hypnotic suggestion"
+ },
+ "Transporte via Plantas": {
+  "p": "a druid stepping into the glowing green trunk of a giant oak, and emerging from another oak in a distant jungle, green light linking both trees",
+  "curadoria": "pessoa parada junto à árvore, sem magia"
+ },
+ "Visão da Verdade": {
+  "p": "a robed wizard with glowing silver eyes looking at a noble in fine clothes whose silver outline reveals a horned demon beneath the disguise, an invisible creature outlined in silver light beside him, palace hall",
+  "curadoria": "retrato de demônio, não mostra a visão verdadeira"
+ },
+ "Bola de Fogo Adiável": {
+  "p": "a small glowing yellow-orange bead hovering in a dark hall, crackling with contained fire, cracks of flame bursting from it",
+  "curadoria": "fogueira em vez de conta de fogo"
+ },
+ "Cárcere de Energia": {
+  "p": "a snarling ogre trapped inside a translucent glowing blue cube of force with faint shimmering bars of light, pounding its fists against the invisible walls, stone dungeon",
+  "curadoria": "jaula de metal comum com fogo, não é prisão de energia"
+ },
+ "Dedo da Morte": {
+  "p": "a black-green bolt of negative energy from a pointing finger striking a medieval soldier, his body withering as a pale zombie silhouette rises",
+  "curadoria": "silhuetas genéricas"
+ },
+ "Espada de Mordenkainen": {
+  "p": "a large spectral translucent blue sword floating alone in the air, slashing down at an ogre, trails of glowing force behind it",
+  "curadoria": "guerreiro posando com espadas"
+ },
+ "Forma Etérea": {
+  "p": "a ghostly translucent adventurer passing through a solid stone wall, grey misty ethereal plane overlapping the world around them",
+  "curadoria": "pessoa em túnel, sem efeito etéreo"
+ },
+ "Inverter a Gravidade": {
+  "p": "medieval soldiers, boulders and carts falling upward into the sky inside a tall cylinder of swirling purple energy, dust raining upward",
+  "curadoria": "torre em vez de gravidade invertida"
+ },
+ "Invocar Celestial": {
+  "p": "a radiant winged celestial spirit with golden armor and a glowing shield descending from the clouds onto a battlefield, a small caster below",
+  "curadoria": "pilar dourado, sem celestial invocado"
+ },
+ "Mansão Magnífica de Mordenkainen": {
+  "p": "a magnificent extradimensional mansion with grand halls"
+ },
+ "Miragem Arcana": {
+  "p": "a vast landscape half real and half illusory, a peaceful meadow on one side and a shimmering illusory swamp and chasm overlaid on the other",
+  "curadoria": "moça deitada em flores, sem ilusão"
+ },
+ "Palavra Sagrada": {
+  "p": "a blinding burst of holy white-gold light radiating outward in a temple, fiends and undead dissolving and being banished into the air",
+  "curadoria": "padre de costas, sem efeito"
+ },
+ "Palavra de Poder: Fortificar": {
+  "p": "a single radiant spoken rune pulsing in the air, golden shields of vitality flaring around six small armored warriors below it",
+  "curadoria": "grupo posando, efeito pouco claro"
+ },
+ "Projetar Imagem": {
+  "p": "a translucent shimmering copy of a wizard speaking to a crowd in a distant city square, the real wizard meditating in a tower inset",
+  "curadoria": "torre e multidão, sem cópia ilusória"
+ },
+ "Rajada Prismática": {
+  "p": "a cone of eight vivid rainbow rays, red, orange, yellow, green, blue, indigo and violet, blasting across a battlefield into a group of orcs",
+  "curadoria": "arco-íris quase ausente, foco na personagem"
+ },
+ "Refugiar": {
+  "p": "a sleeping figure in suspended animation fading into invisibility inside a hidden vault, a floating scrying eye failing to see it",
+  "curadoria": "pessoa dormindo genérica"
+ },
+ "Regeneração": {
+  "p": "an armored dwarf warrior in full plate and chainmail sitting on a rock, a robed cleric touching his shoulder, a new arm of glowing green light forming from his empty sleeve, green leaves and motes swirling, forest camp",
+  "curadoria": "homem de torso nu e com feridas; braço não regenera"
+ },
+ "Ressurreição": {
+  "p": "an ancient skeleton in tattered robes on a stone slab gaining flesh and color amid swirling white-gold radiant light, half restored into a living elderly man opening his eyes, a robed cleric touching its hand",
+  "curadoria": "esqueleto deitado sem sinal de voltar à vida"
+ },
+ "Simulacro": {
+  "p": "an exact icy duplicate of a wizard shaped from snow standing beside the original, frost glittering on the copy's skin",
+  "curadoria": "monte de neve com figura, sem duplicata"
+ },
+ "Símbolo": {
+  "p": "a powerful glowing glyph inscribed on a stone floor"
+ },
+ "Teleporte": {
+  "p": "a party of adventurers dissolving in a brilliant flash of blue light into sparkles, their silhouettes reappearing atop a distant mountain",
+  "curadoria": "figura em montanha, teleporte pouco claro"
+ },
+ "Tempestade de Fogo": {
+  "p": "a raging firestorm of towering flame columns sweeping through a medieval street, burning buildings, roaring orange fire everywhere",
+  "curadoria": "fera de fogo domina"
+ },
+ "Transição Planar": {
+  "p": "adventurers stepping through a portal to another plane"
+ },
+ "Antipatia/Simpatia": {
+  "p": "a magical aura repelling creatures and attracting others"
+ },
+ "Aura Sagrada": {
+  "p": "a radiant dome of soft white holy light around a group of allies, an undead attacker blinded by flaring light as it strikes them",
+  "curadoria": "figura caveira posando"
+ },
+ "Campo Antimagia": {
+  "p": "a bald robed wizard standing calm in a stone courtyard, a dull grey translucent dome around him, three enemy wizards casting blue and red bolts that dissolve into grey smoke at the dome surface, his own staff dark and unlit",
+  "curadoria": "fogo ativo dentro da esfera, contrário à magia"
+ },
+ "Clone": {
+  "p": "a large glass alchemical vessel filled with murky green fluid on a laboratory table, holding a sleeping armored dwarf duplicate curled up inside, an identical armored dwarf standing beside it, candles and bottles around",
+  "curadoria": "figura feminina com aparência sensual e pouca roupa"
+ },
+ "Controlar o Clima": {
+  "p": "a massive swirling storm in the sky spiralling around an arm raised from a hilltop, rain, wind and lightning bending to its will over a valley",
+  "curadoria": "mulher com espadas douradas, sem clima"
+ },
+ "Dominar Monstro": {
+  "p": "a huge wyvern with glowing violet eyes kneeling obediently, purple mental threads linking its head to a small figure in front of it",
+  "curadoria": "retrato de mulher, sem monstro"
+ },
+ "Explosão Solar": {
+  "p": "a blinding explosion of sunlight"
+ },
+ "Formas Animais": {
+  "p": "a party of four armored adventurers mid-transformation, one turning into a brown bear, one into a tiger, one into a giant eagle, their armor melting into fur and feathers in swirling green light, forest clearing",
+  "curadoria": "aventureiros ao lado de tigres, sem transformação"
+ },
+ "Labirinto": {
+  "p": "a vast endless shifting stone labyrinth seen from above, glowing violet walls stretching to every horizon, a tiny trapped creature in the center",
+  "curadoria": "túnel roxo, sem labirinto"
+ },
+ "Limpar a Mente": {
+  "p": "an armored knight standing calmly with a shimmering golden barrier around his head, tendrils of purple psychic energy from a mind flayer shattering harmlessly against the barrier, dark dungeon",
+  "curadoria": "apenas um brasão de escudo, sem efeito na criatura"
+ },
+ "Loquacidade": {
+  "p": "a charming robed bard bowing before a seated king in a throne room, a soft silver glow around the bard's lips and throat, the king and courtiers smiling and leaning forward enchanted, golden candlelight",
+  "curadoria": "texto/letras na imagem"
+ },
+ "Nuvem Incendiária": {
+  "p": "a cloud of burning embers"
+ },
+ "Palavra de Poder: Atordoar": {
+  "p": "golden concussive ripples of a spoken word of power striking a giant warrior frozen mid-swing, eyes blank, weapon slipping from his grip",
+  "curadoria": "cavaleiro posando sem atordoamento"
+ },
+ "Semiplano": {
+  "p": "a shadowy door outlined in faint violet light standing in a stone dungeon wall, opened to reveal an empty wooden room floating in a starry void beyond it",
+  "curadoria": "porta comum com a letra A, texto na imagem"
+ },
+ "Suplício": {
+  "p": "a robed wizard sitting dazed on a library floor staring blankly with an empty smile, his head wrapped in a cracked violet glowing crown of psychic energy, scattered papers and a dropped staff, an enemy sorcerer with an outstretched hand in the doorway",
+  "curadoria": "rosto de caveira lê como lich/morto-vivo"
+ },
+ "Telepatia": {
+  "p": "a glowing silver thread of thought stretching across the land, linking the foreheads of two small figures, one at a castle and one in a desert",
+  "curadoria": "castelo no deserto, sem ligação"
+ },
+ "Terremoto": {
+  "p": "the ground splitting into deep fissures in a medieval city square, buildings collapsing, people falling as the earth heaves and shakes",
+  "curadoria": "prédio moderno com pernas"
+ },
+ "Tsunami": {
+  "p": "a colossal vertical wall of dark ocean water hundreds of feet tall towering over a small coastal fishing town, foam spraying from its crest, tiny figures fleeing on the docks",
+  "curadoria": "ondas comuns batendo em penhasco, não uma muralha de água"
+ },
+ "Aprisionamento": {
+  "p": "a demon bound by glowing golden chains being sucked into a tiny gemstone, swirling runic light pulling it into the gem",
+  "curadoria": "close de joias, sem aprisionamento"
+ },
+ "Chuva de Meteoros": {
+  "p": "fiery meteors raining down from the sky onto a battlefield"
+ },
+ "Cura Completa em Massa": {
+  "p": "a wave of golden healing light spreading across a battlefield, dozens of wounded medieval soldiers rising as their wounds glow and close",
+  "curadoria": "guerreiro de costas, sem cura"
+ },
+ "Desejo": {
+  "p": "a robed archmage raising both arms as reality cracks open around him like shattered glass, a ruined castle rebuilding itself and golden light rewriting the sky above him",
+  "curadoria": "retrato genérico de mago com orbe"
+ },
+ "Encarnação Fantasmagórica": {
+  "p": "a group of terrified medieval soldiers clutching their heads, each surrounded by translucent ghostly nightmare shapes of their worst fears, shadowy illusions looming over them, misty battlefield at night",
+  "curadoria": "demônio genérico, sem sensação de ilusão nas vítimas"
+ },
+ "Metamorfose": {
+  "p": "a robed wizard mid-transformation into a huge red dragon, his body growing scales, wings and a long tail in a swirl of magical light, torn robes falling away, ruined castle courtyard",
+  "curadoria": "apenas um dragão, sem transformação"
+ },
+ "Muralha Prismática": {
+  "p": "a vast opaque wall of seven layered colored light bands red, orange, yellow, green, blue, indigo and violet standing across a mountain pass, an armored knight stopped before it",
+  "curadoria": "fumaça vermelha e roxa, não uma parede de sete cores"
+ },
+ "Palavra de Poder: Matar": {
+  "p": "a robed warlock pointing at an armored knight, a single black shockwave ripple flying from his mouth, the knight collapsing lifeless as a faint ghostly soul fades from his body, dark ruined hall",
+  "curadoria": "contém o texto BLOCK na imagem"
+ },
+ "Palavra de Poder: Salvar": {
+  "p": "a surge of golden healing light bathing a fallen knight on the ground, his wounds sealing as he rises to his feet",
+  "curadoria": "só pernas"
+ },
+ "Parar o Tempo": {
+  "p": "a robed wizard walking through a frozen battle, a thrown spear and arrows hanging still in midair, a falling goblet of wine and its splash suspended above a table, medieval soldiers motionless in mid-leap, everything tinted pale blue except the wizard",
+  "curadoria": "não há congelamento visível, soldados apenas andando"
+ },
+ "Polimorfia Total": {
+  "p": "a robed wizard pointing a glowing wand at a goblin that is transforming into a large brown bear, half goblin and half bear in a swirl of green magical light, forest clearing",
+  "curadoria": "monstro genérico, sem transformação"
+ },
+ "Portal": {
+  "p": "a huge circular portal of swirling orange flame opening in the air, showing the brass towers of the City of Brass on the elemental plane of fire",
+  "curadoria": "mostra um avião"
+ },
+ "Projeção Astral": {
+  "p": "several armored adventurers asleep on stone beds in a temple, translucent silvery copies of them in full armor rising out of their bodies, connected by long silver cords, floating up into a starry silver sky",
+  "curadoria": "figuras femininas aparentando nudez"
+ },
+ "Ressurreição Verdadeira": {
+  "p": "a pillar of blinding divine white light shining down on a stone altar, a pile of dust and bones forming into a fully armored living paladin who opens his eyes, robed priests praying around the altar",
+  "curadoria": "corpo seminu e emaciado sobre o altar"
+ },
+ "Sexto Sentido": {
+  "p": "faint golden ghost images of incoming arrows and sword blows showing the next moments, a warrior already dodging before they strike",
+  "curadoria": "arqueiros genéricos, sem presciência"
+ },
+ "Tempestade da Vingança": {
+  "p": "a gigantic churning black storm cloud over a battlefield, lightning bolts striking medieval soldiers, acid rain and hailstones pounding the ground",
+  "curadoria": "retrato de mulher, sem tempestade"
+ }
 }

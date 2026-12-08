@@ -1,4 +1,4 @@
-const CACHE = "grimorio-v4";
+const CACHE = "grimorio-v5";
 const ASSETS = [
   "./",
   "./index.html",
